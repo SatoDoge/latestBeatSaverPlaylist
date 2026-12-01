@@ -1,250 +1,202 @@
 {
-  "playlistTitle": "2026-11-29T15:18:48.265Z~2026-11-30T15:18:48.265Z",
+  "playlistTitle": "2026-11-30T15:18:48.344Z~2026-12-01T15:18:48.344Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-11-29T15:18:48.265Z and 2026-11-30T15:18:48.265Z",
+  "discripstion": "Maps published between 2026-11-30T15:18:48.344Z and 2026-12-01T15:18:48.344Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
-      "key": "562ad",
-      "songName": "SP-# - tinnitus",
-      "hash": "fb593363b8eb61db4ad585d58ffe8562180c6618",
-      "levelid": "custom_level_fb593363b8eb61db4ad585d58ffe8562180c6618"
+      "key": "562fa",
+      "songName": "Knock2 - Christmas dashstar* ",
+      "hash": "a0224c2af53775344abdd87b33c962bd870602c8",
+      "levelid": "custom_level_a0224c2af53775344abdd87b33c962bd870602c8"
     },
     {
-      "key": "562ab",
-      "songName": "BOA - Atlantis Princess",
-      "hash": "fcfc661b09f68e24e2ef7cd0bde9a7f645871781",
-      "levelid": "custom_level_fcfc661b09f68e24e2ef7cd0bde9a7f645871781"
+      "key": "562f9",
+      "songName": "Kamikoto & SHǍNMĀO - Demigod",
+      "hash": "04af5ff399bc1b3328f7526fbbbe9fc1d0b958aa",
+      "levelid": "custom_level_04af5ff399bc1b3328f7526fbbbe9fc1d0b958aa"
     },
     {
-      "key": "562a8",
-      "songName": "Boogie with a suitcase",
-      "hash": "49e57d05f7c40866e1af49551f8d227371cb3e5d",
-      "levelid": "custom_level_49e57d05f7c40866e1af49551f8d227371cb3e5d"
+      "key": "562f4",
+      "songName": "Lil Peep - nuts",
+      "hash": "85b8f7d043e12933b6884f8fef4e1f1d9155d21e",
+      "levelid": "custom_level_85b8f7d043e12933b6884f8fef4e1f1d9155d21e"
     },
     {
-      "key": "562a7",
-      "songName": "Cha Shcha (Ча Ща)",
-      "hash": "d7f94fdb2b2264bb832875b5f6b6915d75bc3865",
-      "levelid": "custom_level_d7f94fdb2b2264bb832875b5f6b6915d75bc3865"
+      "key": "562ed",
+      "songName": "LOVE OF MY LIFE (beat only)",
+      "hash": "d9c080ef34c892924d558ffcf42bd65e6b6dc0ef",
+      "levelid": "custom_level_d9c080ef34c892924d558ffcf42bd65e6b6dc0ef"
     },
     {
-      "key": "562a5",
-      "songName": "THÉA - CAVALE! CAVALE!",
-      "hash": "16fb661d301f57226536d2e02f9dff987fc98111",
-      "levelid": "custom_level_16fb661d301f57226536d2e02f9dff987fc98111"
+      "key": "562e9",
+      "songName": "【Ado】BRAIN 歌いました",
+      "hash": "aabd37211ea37c28baba6f07a26fc069e868a0c2",
+      "levelid": "custom_level_aabd37211ea37c28baba6f07a26fc069e868a0c2"
     },
     {
-      "key": "562a4",
-      "songName": "Camellia - Alibi (feat.Hatsune Miku)",
-      "hash": "946f0b463f0d8146c1bb76ef77862727053b1d94",
-      "levelid": "custom_level_946f0b463f0d8146c1bb76ef77862727053b1d94"
+      "key": "562e8",
+      "songName": "キラリスト・ジュエリスト (キラッとプリ☆チャン OP5)",
+      "hash": "d9896a3cda9bc61fa47dbd384b55d7442eba8c3b",
+      "levelid": "custom_level_d9896a3cda9bc61fa47dbd384b55d7442eba8c3b"
     },
     {
-      "key": "562a3",
-      "songName": "Mark Rober Boss Theme",
-      "hash": "c03eef2b602c7353590f18cd3cb1a25baff7788a",
-      "levelid": "custom_level_c03eef2b602c7353590f18cd3cb1a25baff7788a"
+      "key": "562e6",
+      "songName": "v2",
+      "hash": "aa6acc5d552d0f403db22e6101e56c90513e66b2",
+      "levelid": "custom_level_aa6acc5d552d0f403db22e6101e56c90513e66b2"
     },
     {
-      "key": "562a1",
-      "songName": "MORE MORE JUMP! × Hatsune Miku - Milk Crown on Sonechka",
-      "hash": "531159f584a4010d1f443ec31ffa26bc3d13eec8",
-      "levelid": "custom_level_531159f584a4010d1f443ec31ffa26bc3d13eec8"
+      "key": "562df",
+      "songName": "Gyat Bumps",
+      "hash": "480c520ab0d64f106a1f5f03a91ba640e9acacad",
+      "levelid": "custom_level_480c520ab0d64f106a1f5f03a91ba640e9acacad"
     },
     {
-      "key": "562a2",
-      "songName": "じゃんけんキラッと！プリ☆チャン (キラッとプリ☆チャン ED4)",
-      "hash": "ab8d5b7f241dd69266af82cd6b31c625bce3e25d",
-      "levelid": "custom_level_ab8d5b7f241dd69266af82cd6b31c625bce3e25d"
+      "key": "562da",
+      "songName": "We Are Young (feat. Janelle Monáe)",
+      "hash": "bc9f4a7ed898929fb1eaca52a827473e1ffcf8f9",
+      "levelid": "custom_level_bc9f4a7ed898929fb1eaca52a827473e1ffcf8f9"
     },
     {
-      "key": "56293",
-      "songName": "Para Italia - My World",
-      "hash": "6b3bc83eb94d9dd54e9e30a7f235a0efc62c7528",
-      "levelid": "custom_level_6b3bc83eb94d9dd54e9e30a7f235a0efc62c7528"
+      "key": "562d9",
+      "songName": "Long Gone - Noah Floersch",
+      "hash": "799b9342bf9d443b6cca218647b26cc1c4eb4497",
+      "levelid": "custom_level_799b9342bf9d443b6cca218647b26cc1c4eb4497"
     },
     {
-      "key": "56291",
-      "songName": "Sesame Street 0001 Intro",
-      "hash": "ae01d8459afe8c09f3175c37d665782cb62fbc87",
-      "levelid": "custom_level_ae01d8459afe8c09f3175c37d665782cb62fbc87"
+      "key": "562d7",
+      "songName": "Boost pad",
+      "hash": "1aa7d22be765c7d52ca5172d54ad502352b8f408",
+      "levelid": "custom_level_1aa7d22be765c7d52ca5172d54ad502352b8f408"
     },
     {
-      "key": "56290",
-      "songName": "I miss it when we...",
-      "hash": "3b2b7ae9701122a132b154fbdccea689d67afbdc",
-      "levelid": "custom_level_3b2b7ae9701122a132b154fbdccea689d67afbdc"
+      "key": "562d6",
+      "songName": "[Poodles/Bloqs] glaive - dnd",
+      "hash": "9f6af7f490150763e1c5d02547fa516f0b3a6108",
+      "levelid": "custom_level_9f6af7f490150763e1c5d02547fa516f0b3a6108"
     },
     {
-      "key": "5628f",
-      "songName": "It’s Butters!",
-      "hash": "0bda59ec8ba101dc9ca75d51422bf4803e5cca65",
-      "levelid": "custom_level_0bda59ec8ba101dc9ca75d51422bf4803e5cca65"
+      "key": "562d3",
+      "songName": "Astral Calamity",
+      "hash": "de5ea07f3c8b5226dce027287de2a01988c17c2e",
+      "levelid": "custom_level_de5ea07f3c8b5226dce027287de2a01988c17c2e"
     },
     {
-      "key": "5628d",
-      "songName": "Dion Timmer - Internet Boy (feat. Micah Martin)   ",
-      "hash": "be35837221cc589eb37c25ec05ddad954a20a5a8",
-      "levelid": "custom_level_be35837221cc589eb37c25ec05ddad954a20a5a8"
+      "key": "562d2",
+      "songName": "astrid",
+      "hash": "410325f9cbf755b1908756c10b7081bfad25a891",
+      "levelid": "custom_level_410325f9cbf755b1908756c10b7081bfad25a891"
     },
     {
-      "key": "56289",
-      "songName": "longestsoloever - No Exit",
-      "hash": "96691b1ef6d0b1e1f93ef1778263a0ba02b8992f",
-      "levelid": "custom_level_96691b1ef6d0b1e1f93ef1778263a0ba02b8992f"
+      "key": "562cd",
+      "songName": "Rafflesia Drums",
+      "hash": "c16b48c84ddd0d82959fb7ad387b12bc1f5a1376",
+      "levelid": "custom_level_c16b48c84ddd0d82959fb7ad387b12bc1f5a1376"
     },
     {
-      "key": "56288",
-      "songName": "Kairiki Bear - Darling Dance",
-      "hash": "00f8c964a822611c081331d2cd140559742e78b1",
-      "levelid": "custom_level_00f8c964a822611c081331d2cd140559742e78b1"
+      "key": "562cc",
+      "songName": "Believe",
+      "hash": "b6e27ede4455755359acb6733d7120621c7a24d4",
+      "levelid": "custom_level_b6e27ede4455755359acb6733d7120621c7a24d4"
     },
     {
-      "key": "56287",
-      "songName": "N!GHT - Level Up!",
-      "hash": "8d2b0e90bfd5763e4fcc314c85130df3323d0c4c",
-      "levelid": "custom_level_8d2b0e90bfd5763e4fcc314c85130df3323d0c4c"
+      "key": "562cb",
+      "songName": "Teeth - 5 Seconds of Summer",
+      "hash": "7293a8a95dc1573e0b86d52504bc02faf3a1d439",
+      "levelid": "custom_level_7293a8a95dc1573e0b86d52504bc02faf3a1d439"
     },
     {
-      "key": "56286",
-      "songName": "Chapter 4 Season 1",
-      "hash": "936818a04a386ce25c03752ee43228ed35a240d3",
-      "levelid": "custom_level_936818a04a386ce25c03752ee43228ed35a240d3"
+      "key": "562ca",
+      "songName": "Aiobahn & NUZB - All of This",
+      "hash": "f38933a60ed11b232fd8d83357d8dc2fccabbe7c",
+      "levelid": "custom_level_f38933a60ed11b232fd8d83357d8dc2fccabbe7c"
     },
     {
-      "key": "56285",
-      "songName": "Machine Love - Jamie Paige",
-      "hash": "aed9c075c06edfc1ecd5baa09b293db626b28edb",
-      "levelid": "custom_level_aed9c075c06edfc1ecd5baa09b293db626b28edb"
+      "key": "562c5",
+      "songName": "YOUNG - ДЕТИ RAVE    ",
+      "hash": "46054f10c5849cee77551b372fe59bdcd4c4ee28",
+      "levelid": "custom_level_46054f10c5849cee77551b372fe59bdcd4c4ee28"
     },
     {
-      "key": "56284",
-      "songName": "Money",
-      "hash": "55e427f3b8aab09cf85d74e1419f2d2ea64cf012",
-      "levelid": "custom_level_55e427f3b8aab09cf85d74e1419f2d2ea64cf012"
+      "key": "562bd",
+      "songName": "beastboi. - COUNTERFEIT [Lightshow Only]",
+      "hash": "0e1c33d3d3e5638a4399ed3e0e7d8e2c6ce09ff3",
+      "levelid": "custom_level_0e1c33d3d3e5638a4399ed3e0e7d8e2c6ce09ff3"
     },
     {
-      "key": "56283",
-      "songName": " это называется любовь",
-      "hash": "b59306e4546b206ef6b28c7bcb12a86a6ab24125",
-      "levelid": "custom_level_b59306e4546b206ef6b28c7bcb12a86a6ab24125"
+      "key": "562bf",
+      "songName": "Elements - John Michael Howell",
+      "hash": "fb2ea4c043168221685ea98880b343f4a5d301b1",
+      "levelid": "custom_level_fb2ea4c043168221685ea98880b343f4a5d301b1"
     },
     {
-      "key": "56282",
-      "songName": "Days Like These Don't Last Forever",
-      "hash": "abeb8fab528ca40f143839b1ddb073589d13f6aa",
-      "levelid": "custom_level_abeb8fab528ca40f143839b1ddb073589d13f6aa"
+      "key": "562ba",
+      "songName": "Manalan Mailla - Vilma Jää",
+      "hash": "b6c3e20da10e255b1488ea6ffa4919b194ab9410",
+      "levelid": "custom_level_b6c3e20da10e255b1488ea6ffa4919b194ab9410"
     },
     {
-      "key": "5627f",
-      "songName": "(It goes like) NaNaNa",
-      "hash": "098a60a36ea684848e3ef90386c219e4c949ba79",
-      "levelid": "custom_level_098a60a36ea684848e3ef90386c219e4c949ba79"
+      "key": "562b8",
+      "songName": "Jamie Miller - Babydoll",
+      "hash": "518196ed79afaa5ab3f270be9e05c27309dcddb1",
+      "levelid": "custom_level_518196ed79afaa5ab3f270be9e05c27309dcddb1"
     },
     {
-      "key": "5627e",
-      "songName": "sxnata - i watch the moon (tek it acoustic)",
-      "hash": "9ba712f5f40e468581f998b789fc0b900b51e19f",
-      "levelid": "custom_level_9ba712f5f40e468581f998b789fc0b900b51e19f"
+      "key": "562b7",
+      "songName": "Últimamente ",
+      "hash": "e19d287ef630c9d836d5d3089d48f32fcdb44bc8",
+      "levelid": "custom_level_e19d287ef630c9d836d5d3089d48f32fcdb44bc8"
     },
     {
-      "key": "5627d",
-      "songName": "Mushrooms",
-      "hash": "cc1d5e16eb2ed0585bc7b708c48442331efccdfb",
-      "levelid": "custom_level_cc1d5e16eb2ed0585bc7b708c48442331efccdfb"
+      "key": "562b4",
+      "songName": "Flint & Figure, Flownastasia - Fall Together",
+      "hash": "cea8d63b39d82a4e912adfab8b0790cfe1ad6fa1",
+      "levelid": "custom_level_cea8d63b39d82a4e912adfab8b0790cfe1ad6fa1"
     },
     {
-      "key": "5627c",
-      "songName": "Caitlin Cook - Conversations With Strangers ",
-      "hash": "fa7a56404be68b168841ec2d0c435a1decc762aa",
-      "levelid": "custom_level_fa7a56404be68b168841ec2d0c435a1decc762aa"
+      "key": "562b6",
+      "songName": "Anticipation",
+      "hash": "0e4bc30346f2107b5e0cb8052ba27ee9c767d55e",
+      "levelid": "custom_level_0e4bc30346f2107b5e0cb8052ba27ee9c767d55e"
     },
     {
-      "key": "5627b",
-      "songName": "The Bass Gang - Hide and Seek (feat. Lauren Paley)",
-      "hash": "2d6e6e55f52e1c2f64b6c13cfe4e406bb15a6d02",
-      "levelid": "custom_level_2d6e6e55f52e1c2f64b6c13cfe4e406bb15a6d02"
+      "key": "562b5",
+      "songName": "Unnecessary Tension",
+      "hash": "eb993b20c720d3aa3d81b01047b31753c2255da0",
+      "levelid": "custom_level_eb993b20c720d3aa3d81b01047b31753c2255da0"
     },
     {
-      "key": "56275",
-      "songName": "Justin Bieber - Ghost",
-      "hash": "b5683d4391b8536f8bfd531711cfff3c5f0bdf07",
-      "levelid": "custom_level_b5683d4391b8536f8bfd531711cfff3c5f0bdf07"
+      "key": "562b3",
+      "songName": "Justin Timberlake-Rock Your Body",
+      "hash": "a4ce24be2897ad4f9bff0eb24ce86edb858be92a",
+      "levelid": "custom_level_a4ce24be2897ad4f9bff0eb24ce86edb858be92a"
     },
     {
-      "key": "56271",
-      "songName": "JVKE - this is what winter feels like",
-      "hash": "ccaefab6d4f09bd3fae4910792a54ac0d5c8ccc1",
-      "levelid": "custom_level_ccaefab6d4f09bd3fae4910792a54ac0d5c8ccc1"
+      "key": "562b2",
+      "songName": "Ghouliday (UNDERTALE Soundtrack) - Toby Fox",
+      "hash": "270844e2e1e8e409f74add0901bfec6a9ac6ce56",
+      "levelid": "custom_level_270844e2e1e8e409f74add0901bfec6a9ac6ce56"
     },
     {
-      "key": "5626e",
-      "songName": "oneMORETIME",
-      "hash": "63a45c844dc38ed0074c801ecc2f76399fc446ba",
-      "levelid": "custom_level_63a45c844dc38ed0074c801ecc2f76399fc446ba"
+      "key": "562b1",
+      "songName": "johnny sins special lg cycle beep",
+      "hash": "77652b7f59c0aaeaaae788becc22adbc1c5f68e5",
+      "levelid": "custom_level_77652b7f59c0aaeaaae788becc22adbc1c5f68e5"
     },
     {
-      "key": "56272",
-      "songName": "nieuwe tune",
-      "hash": "0356b2401361f31e8381dd47e675420acfd99d1e",
-      "levelid": "custom_level_0356b2401361f31e8381dd47e675420acfd99d1e"
+      "key": "562af",
+      "songName": "LET IT DIE(MY FIRST STORY)",
+      "hash": "fe4d4297be9494408999d768b391ed6027abf510",
+      "levelid": "custom_level_fe4d4297be9494408999d768b391ed6027abf510"
     },
     {
-      "key": "56270",
-      "songName": "Ratata",
-      "hash": "41a4b8ff32494b901e709b068229c5b07aca5cb9",
-      "levelid": "custom_level_41a4b8ff32494b901e709b068229c5b07aca5cb9"
-    },
-    {
-      "key": "5626d",
-      "songName": "Vertile - Everything Changes",
-      "hash": "6e09f65730982d4c094864d6ffc68876c45149ab",
-      "levelid": "custom_level_6e09f65730982d4c094864d6ffc68876c45149ab"
-    },
-    {
-      "key": "5626c",
-      "songName": "Kai Wachi - Glow In The Dark (ft. Trella)",
-      "hash": "317be2333be8a38d8eb7579cd3b121f636f5640a",
-      "levelid": "custom_level_317be2333be8a38d8eb7579cd3b121f636f5640a"
-    },
-    {
-      "key": "5626a",
-      "songName": "AVA MAX - OMG! WHATS HAPPENING",
-      "hash": "6d362186daf97f98468a5c344218c9d7dbfc67bb",
-      "levelid": "custom_level_6d362186daf97f98468a5c344218c9d7dbfc67bb"
-    },
-    {
-      "key": "56269",
-      "songName": "Gta 6 Aint On The Pc ",
-      "hash": "a747ab8d1096455825472f4737eafd0b6d289efe",
-      "levelid": "custom_level_a747ab8d1096455825472f4737eafd0b6d289efe"
-    },
-    {
-      "key": "561cf",
-      "songName": "Kabocha - EmbryO",
-      "hash": "1f9bf6f02f10f8a96dc509542460bd31984a7861",
-      "levelid": "custom_level_1f9bf6f02f10f8a96dc509542460bd31984a7861"
-    },
-    {
-      "key": "5625c",
-      "songName": "I am going to bark at you",
-      "hash": "46fecd0fd9eb55d4ff7464fbb78696c0a836170d",
-      "levelid": "custom_level_46fecd0fd9eb55d4ff7464fbb78696c0a836170d"
-    },
-    {
-      "key": "56256",
-      "songName": "Lovers 2 Lovers",
-      "hash": "cee9b1d26dfdf560e907ca6c77d19931511b60cc",
-      "levelid": "custom_level_cee9b1d26dfdf560e907ca6c77d19931511b60cc"
-    },
-    {
-      "key": "56250",
-      "songName": "You vs Kaleidoscope III",
-      "hash": "942eaa282e4362814934c4b97c629f40864d1b47",
-      "levelid": "custom_level_942eaa282e4362814934c4b97c629f40864d1b47"
+      "key": "562ae",
+      "songName": "Gibberish",
+      "hash": "55c2545f6d7cb63d17f9e877ae73765658a08e26",
+      "levelid": "custom_level_55c2545f6d7cb63d17f9e877ae73765658a08e26"
     }
   ],
   "image": ""
