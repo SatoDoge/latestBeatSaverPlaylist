@@ -1,220 +1,166 @@
 {
-  "playlistTitle": "2026-12-02T15:18:48.069Z~2026-12-03T15:18:48.069Z",
+  "playlistTitle": "2026-12-03T15:18:47.882Z~2026-12-04T15:18:47.882Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-12-02T15:18:48.069Z and 2026-12-03T15:18:48.069Z",
+  "discripstion": "Maps published between 2026-12-03T15:18:47.882Z and 2026-12-04T15:18:47.882Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
-      "key": "563cb",
-      "songName": "[Vivify] I'm Poppy",
-      "hash": "b66a91e880340534213a84cfadd270e9dab32762",
-      "levelid": "custom_level_b66a91e880340534213a84cfadd270e9dab32762"
+      "key": "56425",
+      "songName": "IU - Bye, Summer",
+      "hash": "91dbdee6964c920ea10dc07ea957c82faf64510d",
+      "levelid": "custom_level_91dbdee6964c920ea10dc07ea957c82faf64510d"
     },
     {
-      "key": "563c1",
-      "songName": "Mindless Self Indulgence - Brooklyn Hype",
-      "hash": "36ddadec62d1fe9a48581659058e9a7da6f028b6",
-      "levelid": "custom_level_36ddadec62d1fe9a48581659058e9a7da6f028b6"
+      "key": "56414",
+      "songName": "ぽっぷらいふ！ / 初音ミク",
+      "hash": "166734bb20ffb7d59216cfe5e5749fad02cefc36",
+      "levelid": "custom_level_166734bb20ffb7d59216cfe5e5749fad02cefc36"
     },
     {
-      "key": "563c0",
-      "songName": "Mr Mr BEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEAST",
-      "hash": "bc709666094818ed781a2fcf4a6f1b7cdc32ca32",
-      "levelid": "custom_level_bc709666094818ed781a2fcf4a6f1b7cdc32ca32"
+      "key": "5640c",
+      "songName": "A・B・C・Dいいね★ダンス (キラッとプリ☆チャン ED6)",
+      "hash": "c31dedffc05bb09e67dab9c071c28bb5ca468499",
+      "levelid": "custom_level_c31dedffc05bb09e67dab9c071c28bb5ca468499"
     },
     {
-      "key": "563bc",
-      "songName": "Chal",
-      "hash": "32147d9fb697f9a6d6e6435c16f10f8ccd6f6210",
-      "levelid": "custom_level_32147d9fb697f9a6d6e6435c16f10f8ccd6f6210"
+      "key": "563dd",
+      "songName": "d.j.ァネイロ, melonade - 過置換 (feat. flower)",
+      "hash": "829430af30f14ca84a5a283b0abc61abe4f1e972",
+      "levelid": "custom_level_829430af30f14ca84a5a283b0abc61abe4f1e972"
     },
     {
-      "key": "563bb",
-      "songName": "イルミナージュ・ランド (キラッとプリ☆チャン OP6)",
-      "hash": "53e18355ea0cdc4a8b73d9d443d66c6926b852d8",
-      "levelid": "custom_level_53e18355ea0cdc4a8b73d9d443d66c6926b852d8"
+      "key": "56409",
+      "songName": "aakairo vs. rocca108 - EQUINOCTIAL POINT [From Sol's RNG]",
+      "hash": "2933efbb4dc46501a272923a14d248d1bf5a0f1a",
+      "levelid": "custom_level_2933efbb4dc46501a272923a14d248d1bf5a0f1a"
     },
     {
-      "key": "563ba",
-      "songName": "Good Vibes",
-      "hash": "4c90bd9feccd70cdd1b91ce8ab619b351c54a6c5",
-      "levelid": "custom_level_4c90bd9feccd70cdd1b91ce8ab619b351c54a6c5"
+      "key": "56408",
+      "songName": "Love note",
+      "hash": "1412e8d27f408c74797d02df1dc80b39ad67c3f9",
+      "levelid": "custom_level_1412e8d27f408c74797d02df1dc80b39ad67c3f9"
     },
     {
-      "key": "563b5",
-      "songName": "Goodbye (Cut) (Nerfed)",
-      "hash": "283f283aa5d614956a6e53b83a44bd7ced7593fa",
-      "levelid": "custom_level_283f283aa5d614956a6e53b83a44bd7ced7593fa"
+      "key": "56407",
+      "songName": "I Deserve This",
+      "hash": "851d4034c165b0a92a93dc15b6989ef994fbc845",
+      "levelid": "custom_level_851d4034c165b0a92a93dc15b6989ef994fbc845"
     },
     {
-      "key": "563b3",
-      "songName": "Super Smash Bros Melee - Break the Targets!",
-      "hash": "65df9be317f2b403f05f9d8089809f8437d99349",
-      "levelid": "custom_level_65df9be317f2b403f05f9d8089809f8437d99349"
+      "key": "56405",
+      "songName": "Latin Gabber",
+      "hash": "85fda444c55cd31edf4ddab16f16e170ff7ca6fd",
+      "levelid": "custom_level_85fda444c55cd31edf4ddab16f16e170ff7ca6fd"
     },
     {
-      "key": "563b0",
-      "songName": "Goodbye (Cut)",
-      "hash": "7cc0a0352bb5a6f66323b57b66730dba9d375f56",
-      "levelid": "custom_level_7cc0a0352bb5a6f66323b57b66730dba9d375f56"
+      "key": "56404",
+      "songName": ".pl",
+      "hash": "6ced37051f11e26547c1bf980593e878c4191e37",
+      "levelid": "custom_level_6ced37051f11e26547c1bf980593e878c4191e37"
     },
     {
-      "key": "563ae",
-      "songName": "Morikazu Aoki - Route 101 (From \"Pokémon Ruby and Sapphire\")",
-      "hash": "3f3171f4d131ca6d7c23aa3bd3fee9739456a524",
-      "levelid": "custom_level_3f3171f4d131ca6d7c23aa3bd3fee9739456a524"
+      "key": "56403",
+      "songName": "Tung Tung Sahurcles",
+      "hash": "9953b40c1b90948d15ebe262e8e0acb81033a255",
+      "levelid": "custom_level_9953b40c1b90948d15ebe262e8e0acb81033a255"
     },
     {
-      "key": "563ad",
-      "songName": " DECO*27 - ジェスチャ feat. 初音ミク",
-      "hash": "8d16913501c6c91ffb46665175b2fa9d2ac20d76",
-      "levelid": "custom_level_8d16913501c6c91ffb46665175b2fa9d2ac20d76"
+      "key": "56402",
+      "songName": "rune (feat. cozie_)",
+      "hash": "66d3790f27b61edab7b995f0d7b5087d1e4932c0",
+      "levelid": "custom_level_66d3790f27b61edab7b995f0d7b5087d1e4932c0"
     },
     {
-      "key": "563ac",
-      "songName": "Say So",
-      "hash": "3683ddde0a4ef93601fe6d439886186dca83411f",
-      "levelid": "custom_level_3683ddde0a4ef93601fe6d439886186dca83411f"
+      "key": "56401",
+      "songName": "Patrick Stanislav",
+      "hash": "61e2f863f342f4ef2a42e925bf1d0d723fe54af4",
+      "levelid": "custom_level_61e2f863f342f4ef2a42e925bf1d0d723fe54af4"
     },
     {
-      "key": "563ab",
-      "songName": "Goodbye Moonmen",
-      "hash": "0dcb0b0fb2a997cf91ec394f96cdc707c81f38db",
-      "levelid": "custom_level_0dcb0b0fb2a997cf91ec394f96cdc707c81f38db"
+      "key": "563fe",
+      "songName": "Ratrace Album",
+      "hash": "a970503cc6eab407c60f2f1a6baa72b0f960c07e",
+      "levelid": "custom_level_a970503cc6eab407c60f2f1a6baa72b0f960c07e"
     },
     {
-      "key": "563a6",
-      "songName": "DragonForce - Dragon Smash Goblin",
-      "hash": "d2c16246f9608b1e3adb8817b61bdb6dac46a188",
-      "levelid": "custom_level_d2c16246f9608b1e3adb8817b61bdb6dac46a188"
+      "key": "563fd",
+      "songName": "Hollywood Dreams",
+      "hash": "408c1f72d81869587f485e3dbf43da932e3aa5b4",
+      "levelid": "custom_level_408c1f72d81869587f485e3dbf43da932e3aa5b4"
     },
     {
-      "key": "563a0",
-      "songName": "Man tossed by 109 mph winds atop Mount Washington",
-      "hash": "d7d43e2f9ff4ec439fa9f0944a7fbf2603701ec4",
-      "levelid": "custom_level_d7d43e2f9ff4ec439fa9f0944a7fbf2603701ec4"
+      "key": "563fc",
+      "songName": "Relapse",
+      "hash": "90912768408f16ac23d15222871e6212bcad53f9",
+      "levelid": "custom_level_90912768408f16ac23d15222871e6212bcad53f9"
     },
     {
-      "key": "5639f",
-      "songName": "Trinkets - Ashnikko",
-      "hash": "4ae7f0fff7215aedbca308e41ac5de4e89422a72",
-      "levelid": "custom_level_4ae7f0fff7215aedbca308e41ac5de4e89422a72"
+      "key": "563ec",
+      "songName": "Hot Mess",
+      "hash": "3b56c12806e5def4844e54fc3797df0475816a25",
+      "levelid": "custom_level_3b56c12806e5def4844e54fc3797df0475816a25"
     },
     {
-      "key": "5639d",
-      "songName": "DEPENDS",
-      "hash": "3d731c9e573b2b3c669332623200f99bc37e15b3",
-      "levelid": "custom_level_3d731c9e573b2b3c669332623200f99bc37e15b3"
+      "key": "563e5",
+      "songName": "Wherever you will you",
+      "hash": "534ebd405cf5b674e68b3e8592225b3c10f27cdf",
+      "levelid": "custom_level_534ebd405cf5b674e68b3e8592225b3c10f27cdf"
     },
     {
-      "key": "5639b",
-      "songName": " MONTAGEM COZES ABECE",
-      "hash": "87d930f0722667f8627de1589ec6ce1b5e089cf8",
-      "levelid": "custom_level_87d930f0722667f8627de1589ec6ce1b5e089cf8"
+      "key": "563e4",
+      "songName": "wintah challenge (470 BPM",
+      "hash": "d4335f60ffb43c56ec63a3941f800622c687b10f",
+      "levelid": "custom_level_d4335f60ffb43c56ec63a3941f800622c687b10f"
     },
     {
-      "key": "5639a",
-      "songName": "Supernova By Epic Mountain [VIVIFY]",
-      "hash": "ed702f8ca9e92a160e25175e8010281944613778",
-      "levelid": "custom_level_ed702f8ca9e92a160e25175e8010281944613778"
+      "key": "563e1",
+      "songName": "Thigh Gap",
+      "hash": "825b54fe854eaa338ad1509b17a2cd9a2e74ce1e",
+      "levelid": "custom_level_825b54fe854eaa338ad1509b17a2cd9a2e74ce1e"
     },
     {
-      "key": "56398",
-      "songName": "Holy War Hospital -  Dj Portugal",
-      "hash": "9e6ea17d6046af43aea6d55c291c593ff0f84a55",
-      "levelid": "custom_level_9e6ea17d6046af43aea6d55c291c593ff0f84a55"
+      "key": "563d9",
+      "songName": "SO87 - Marbles",
+      "hash": "fad844fa43516f9cfadb5da99678243084619e30",
+      "levelid": "custom_level_fad844fa43516f9cfadb5da99678243084619e30"
     },
     {
-      "key": "56372",
-      "songName": "Carol of the Bells - Pentatonix",
-      "hash": "f3396b04226cff245855472dc61486fb9bdb4a80",
-      "levelid": "custom_level_f3396b04226cff245855472dc61486fb9bdb4a80"
+      "key": "563dc",
+      "songName": "You Set Me Free - Unfaded Studios (ft. Nerea Mayor)",
+      "hash": "50e230829b430c22328788c99085d78ece6aaa79",
+      "levelid": "custom_level_50e230829b430c22328788c99085d78ece6aaa79"
     },
     {
-      "key": "56396",
-      "songName": "Travis Scott - Burn This Shit Down (GTA VI Soundtrack)",
-      "hash": "295b90c0f66d1b5cbe76f596581535a187b8d91f",
-      "levelid": "custom_level_295b90c0f66d1b5cbe76f596581535a187b8d91f"
+      "key": "5635a",
+      "songName": "[CS New Years 2027 Countdown ❄️] Altermis & takehirotei & Violet Delta - Christmas Slop (takehirotei \"omnigenre\" remix)",
+      "hash": "43d0fcbc3a128d4a7414494ce6867d178811d822",
+      "levelid": "custom_level_43d0fcbc3a128d4a7414494ce6867d178811d822"
     },
     {
-      "key": "5638f",
-      "songName": "El chaupalin",
-      "hash": "3d9c2c505538d5422fe2c285f7c44daaa59b7afa",
-      "levelid": "custom_level_3d9c2c505538d5422fe2c285f7c44daaa59b7afa"
+      "key": "563d8",
+      "songName": "yanito 932 aye",
+      "hash": "ef35cc6668cf34c1614b78fbb6ff7b854bf55d3f",
+      "levelid": "custom_level_ef35cc6668cf34c1614b78fbb6ff7b854bf55d3f"
     },
     {
-      "key": "5638e",
-      "songName": "How To Make A CPU",
-      "hash": "a1034738f19a5d69e26610bf8da0ad765d5076f7",
-      "levelid": "custom_level_a1034738f19a5d69e26610bf8da0ad765d5076f7"
+      "key": "5638b",
+      "songName": "yukzen - untitled",
+      "hash": "eea5510ec60154dc89b00204a4308e41755bed90",
+      "levelid": "custom_level_eea5510ec60154dc89b00204a4308e41755bed90"
     },
     {
-      "key": "5638a",
-      "songName": "You vs Kaleidoscope V",
-      "hash": "e42423ce0aee37f2695ba2e8d86f087a89a9ae7c",
-      "levelid": "custom_level_e42423ce0aee37f2695ba2e8d86f087a89a9ae7c"
+      "key": "563d2",
+      "songName": "The Paws Element - Стать котом (Become a Cat)",
+      "hash": "fa17673f350f567150f416ccca2768404dd0ee4a",
+      "levelid": "custom_level_fa17673f350f567150f416ccca2768404dd0ee4a"
     },
     {
-      "key": "56389",
-      "songName": "Give Me Love",
-      "hash": "9e2ad23d2b7be826691f440cf5d87dbcc7a9e489",
-      "levelid": "custom_level_9e2ad23d2b7be826691f440cf5d87dbcc7a9e489"
-    },
-    {
-      "key": "56388",
-      "songName": "Norma Sheffield - Silent Night",
-      "hash": "591f72ad3b3d09afa87792d0249ff8ea6a10d7d6",
-      "levelid": "custom_level_591f72ad3b3d09afa87792d0249ff8ea6a10d7d6"
-    },
-    {
-      "key": "56368",
-      "songName": "Neil Cicierega - Bustin [Retired Diamonds Collab]",
-      "hash": "c94db717da9b7077565c3fe26fd4ba37962ba83e",
-      "levelid": "custom_level_c94db717da9b7077565c3fe26fd4ba37962ba83e"
-    },
-    {
-      "key": "56354",
-      "songName": "[CS New Years 2027 Countdown ❄️] Laufey - Winter Wonderland",
-      "hash": "6b214342eaf63243eb85391e293fabb2f51cc046",
-      "levelid": "custom_level_6b214342eaf63243eb85391e293fabb2f51cc046"
-    },
-    {
-      "key": "56386",
-      "songName": "You vs Kaleidoscope IV",
-      "hash": "e8d3e4fa266862928a740fcbdc8b1a00c01c2ed8",
-      "levelid": "custom_level_e8d3e4fa266862928a740fcbdc8b1a00c01c2ed8"
-    },
-    {
-      "key": "56384",
-      "songName": "Hypnodancer",
-      "hash": "06f56b2719d3df94be8ca997fd4340d079bd9609",
-      "levelid": "custom_level_06f56b2719d3df94be8ca997fd4340d079bd9609"
-    },
-    {
-      "key": "56382",
-      "songName": "Daddy Yankee, Bizarrap - Pa Qué Llorar",
-      "hash": "5f9f7573c11ef4426d55ed3fde66b84a6f459c7e",
-      "levelid": "custom_level_5f9f7573c11ef4426d55ed3fde66b84a6f459c7e"
-    },
-    {
-      "key": "4e602",
-      "songName": "[V4] Twenty One Pilots - One Way",
-      "hash": "18ff24a6dc198bed7bf4ce30398dcdefd38a5433",
-      "levelid": "custom_level_18ff24a6dc198bed7bf4ce30398dcdefd38a5433"
-    },
-    {
-      "key": "5637a",
-      "songName": "[2000s Nostalgia Pack] Rihanna - Don't Stop The Music lightshow",
-      "hash": "508f4a887d03632e3a7a65a934cc9b5e143253f9",
-      "levelid": "custom_level_508f4a887d03632e3a7a65a934cc9b5e143253f9"
-    },
-    {
-      "key": "56376",
-      "songName": "ULTRAKILL ИМБА",
-      "hash": "b2aebf742d0f9c8f62aeb291bcdc2176426b8350",
-      "levelid": "custom_level_b2aebf742d0f9c8f62aeb291bcdc2176426b8350"
+      "key": "563cd",
+      "songName": "Illenium, William Black - My Own Advice (ft. Alana Springs)",
+      "hash": "60ed8d9c874fcb93337d13044e7e9d67b87d2150",
+      "levelid": "custom_level_60ed8d9c874fcb93337d13044e7e9d67b87d2150"
     }
   ],
   "image": ""
