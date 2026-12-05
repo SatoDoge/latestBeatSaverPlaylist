@@ -1,166 +1,250 @@
 {
-  "playlistTitle": "2026-12-03T15:18:47.882Z~2026-12-04T15:18:47.882Z",
+  "playlistTitle": "2026-12-04T15:18:47.983Z~2026-12-05T15:18:47.983Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-12-03T15:18:47.882Z and 2026-12-04T15:18:47.882Z",
+  "discripstion": "Maps published between 2026-12-04T15:18:47.983Z and 2026-12-05T15:18:47.983Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
-      "key": "56425",
-      "songName": "IU - Bye, Summer",
-      "hash": "91dbdee6964c920ea10dc07ea957c82faf64510d",
-      "levelid": "custom_level_91dbdee6964c920ea10dc07ea957c82faf64510d"
+      "key": "56470",
+      "songName": "acu",
+      "hash": "6529e2b592ee226c3a36957cb14bd5613f19a6f9",
+      "levelid": "custom_level_6529e2b592ee226c3a36957cb14bd5613f19a6f9"
     },
     {
-      "key": "56414",
-      "songName": "ぽっぷらいふ！ / 初音ミク",
-      "hash": "166734bb20ffb7d59216cfe5e5749fad02cefc36",
-      "levelid": "custom_level_166734bb20ffb7d59216cfe5e5749fad02cefc36"
+      "key": "5646f",
+      "songName": "LilyPichu - last cup of coffee",
+      "hash": "a4e2e37beb85633c6c6eb98a5dd192306049a199",
+      "levelid": "custom_level_a4e2e37beb85633c6c6eb98a5dd192306049a199"
     },
     {
-      "key": "5640c",
-      "songName": "A・B・C・Dいいね★ダンス (キラッとプリ☆チャン ED6)",
-      "hash": "c31dedffc05bb09e67dab9c071c28bb5ca468499",
-      "levelid": "custom_level_c31dedffc05bb09e67dab9c071c28bb5ca468499"
+      "key": "5646e",
+      "songName": "ORCA",
+      "hash": "f6000a70ae52c8496cfb78c0f1322e8926c579c0",
+      "levelid": "custom_level_f6000a70ae52c8496cfb78c0f1322e8926c579c0"
     },
     {
-      "key": "563dd",
-      "songName": "d.j.ァネイロ, melonade - 過置換 (feat. flower)",
-      "hash": "829430af30f14ca84a5a283b0abc61abe4f1e972",
-      "levelid": "custom_level_829430af30f14ca84a5a283b0abc61abe4f1e972"
+      "key": "5646d",
+      "songName": "He Is Not Dead, but Sleepeth",
+      "hash": "994762237bc8334e2098bc5c969c38b565e64248",
+      "levelid": "custom_level_994762237bc8334e2098bc5c969c38b565e64248"
     },
     {
-      "key": "56409",
-      "songName": "aakairo vs. rocca108 - EQUINOCTIAL POINT [From Sol's RNG]",
-      "hash": "2933efbb4dc46501a272923a14d248d1bf5a0f1a",
-      "levelid": "custom_level_2933efbb4dc46501a272923a14d248d1bf5a0f1a"
+      "key": "5646c",
+      "songName": "Ex Nihilo",
+      "hash": "b782e41c49778926a72e48961dd1738fdbf9e419",
+      "levelid": "custom_level_b782e41c49778926a72e48961dd1738fdbf9e419"
     },
     {
-      "key": "56408",
-      "songName": "Love note",
-      "hash": "1412e8d27f408c74797d02df1dc80b39ad67c3f9",
-      "levelid": "custom_level_1412e8d27f408c74797d02df1dc80b39ad67c3f9"
+      "key": "56449",
+      "songName": "[CS New Years 2027 Countdown ❄️] Sabrina Carpenter - A Nonsense Christmas",
+      "hash": "0849a62a3b43c5c0d6cb6892ed4445da9f0535d7",
+      "levelid": "custom_level_0849a62a3b43c5c0d6cb6892ed4445da9f0535d7"
     },
     {
-      "key": "56407",
-      "songName": "I Deserve This",
-      "hash": "851d4034c165b0a92a93dc15b6989ef994fbc845",
-      "levelid": "custom_level_851d4034c165b0a92a93dc15b6989ef994fbc845"
+      "key": "5646b",
+      "songName": "Bloody Tears (40Nix Windows Remix)",
+      "hash": "c57132db2cc419f32524bded97c693e5fd1f3d2c",
+      "levelid": "custom_level_c57132db2cc419f32524bded97c693e5fd1f3d2c"
     },
     {
-      "key": "56405",
-      "songName": "Latin Gabber",
-      "hash": "85fda444c55cd31edf4ddab16f16e170ff7ca6fd",
-      "levelid": "custom_level_85fda444c55cd31edf4ddab16f16e170ff7ca6fd"
+      "key": "56469",
+      "songName": "One Last Kiss",
+      "hash": "1ba5d764c3beb99511386d240b59bc159a6d0767",
+      "levelid": "custom_level_1ba5d764c3beb99511386d240b59bc159a6d0767"
     },
     {
-      "key": "56404",
-      "songName": ".pl",
-      "hash": "6ced37051f11e26547c1bf980593e878c4191e37",
-      "levelid": "custom_level_6ced37051f11e26547c1bf980593e878c4191e37"
+      "key": "56465",
+      "songName": "Premier - Hlupaku Najdu Te",
+      "hash": "f88baff3e6b19b723c62f160ceeba80ed573c240",
+      "levelid": "custom_level_f88baff3e6b19b723c62f160ceeba80ed573c240"
     },
     {
-      "key": "56403",
-      "songName": "Tung Tung Sahurcles",
-      "hash": "9953b40c1b90948d15ebe262e8e0acb81033a255",
-      "levelid": "custom_level_9953b40c1b90948d15ebe262e8e0acb81033a255"
+      "key": "56463",
+      "songName": "La Bandera V 1.3 Deorro & Santa Fe Klan WIP",
+      "hash": "94f019bc964df68927e95f8bdacf6983363610ca",
+      "levelid": "custom_level_94f019bc964df68927e95f8bdacf6983363610ca"
     },
     {
-      "key": "56402",
-      "songName": "rune (feat. cozie_)",
-      "hash": "66d3790f27b61edab7b995f0d7b5087d1e4932c0",
-      "levelid": "custom_level_66d3790f27b61edab7b995f0d7b5087d1e4932c0"
+      "key": "5645f",
+      "songName": "ルミナンスプリンセス (キラッとプリ☆チャン OP7)",
+      "hash": "45a93b16849ab9ed959cd5044bb827d88641790a",
+      "levelid": "custom_level_45a93b16849ab9ed959cd5044bb827d88641790a"
     },
     {
-      "key": "56401",
-      "songName": "Patrick Stanislav",
-      "hash": "61e2f863f342f4ef2a42e925bf1d0d723fe54af4",
-      "levelid": "custom_level_61e2f863f342f4ef2a42e925bf1d0d723fe54af4"
+      "key": "5645b",
+      "songName": "Imagine Dragons - Radioactive",
+      "hash": "5e65a3b8a2156f1ddbdedc2a7646a5f09e51b7ec",
+      "levelid": "custom_level_5e65a3b8a2156f1ddbdedc2a7646a5f09e51b7ec"
     },
     {
-      "key": "563fe",
-      "songName": "Ratrace Album",
-      "hash": "a970503cc6eab407c60f2f1a6baa72b0f960c07e",
-      "levelid": "custom_level_a970503cc6eab407c60f2f1a6baa72b0f960c07e"
+      "key": "5645a",
+      "songName": "BRRD - WHEN YOUR PALICO'S BAG IS FULL BUT IT'S JUST ROCKS",
+      "hash": "45602adf38beb1b20147ae9750a0bf1369bbf9c2",
+      "levelid": "custom_level_45602adf38beb1b20147ae9750a0bf1369bbf9c2"
     },
     {
-      "key": "563fd",
-      "songName": "Hollywood Dreams",
-      "hash": "408c1f72d81869587f485e3dbf43da932e3aa5b4",
-      "levelid": "custom_level_408c1f72d81869587f485e3dbf43da932e3aa5b4"
+      "key": "56459",
+      "songName": "walk this world with me ",
+      "hash": "90ffd09513f3534dcfda855014d78db95727f7c0",
+      "levelid": "custom_level_90ffd09513f3534dcfda855014d78db95727f7c0"
     },
     {
-      "key": "563fc",
-      "songName": "Relapse",
-      "hash": "90912768408f16ac23d15222871e6212bcad53f9",
-      "levelid": "custom_level_90912768408f16ac23d15222871e6212bcad53f9"
+      "key": "56458",
+      "songName": "Manila Killa - Everyday, Everyday (ft. Nevve)",
+      "hash": "c5388da732af6d2dc647363d615ccde477a8b61a",
+      "levelid": "custom_level_c5388da732af6d2dc647363d615ccde477a8b61a"
     },
     {
-      "key": "563ec",
-      "songName": "Hot Mess",
-      "hash": "3b56c12806e5def4844e54fc3797df0475816a25",
-      "levelid": "custom_level_3b56c12806e5def4844e54fc3797df0475816a25"
+      "key": "56455",
+      "songName": "ILLIT - Super in Love",
+      "hash": "e7f94c15130e5c9bc4380eb4e9b0acb9c15733e1",
+      "levelid": "custom_level_e7f94c15130e5c9bc4380eb4e9b0acb9c15733e1"
     },
     {
-      "key": "563e5",
-      "songName": "Wherever you will you",
-      "hash": "534ebd405cf5b674e68b3e8592225b3c10f27cdf",
-      "levelid": "custom_level_534ebd405cf5b674e68b3e8592225b3c10f27cdf"
+      "key": "56454",
+      "songName": "WINTAH CHALLENGE (450 bpm)",
+      "hash": "7f72f0f70453241a011c9168b9ba811ccae49f39",
+      "levelid": "custom_level_7f72f0f70453241a011c9168b9ba811ccae49f39"
     },
     {
-      "key": "563e4",
-      "songName": "wintah challenge (470 BPM",
-      "hash": "d4335f60ffb43c56ec63a3941f800622c687b10f",
-      "levelid": "custom_level_d4335f60ffb43c56ec63a3941f800622c687b10f"
+      "key": "56453",
+      "songName": "Type O Negative - I dont wanna be me",
+      "hash": "bd2126bcc48af36f8a821e58b79dc2ee9ccf69e1",
+      "levelid": "custom_level_bd2126bcc48af36f8a821e58b79dc2ee9ccf69e1"
     },
     {
-      "key": "563e1",
-      "songName": "Thigh Gap",
-      "hash": "825b54fe854eaa338ad1509b17a2cd9a2e74ce1e",
-      "levelid": "custom_level_825b54fe854eaa338ad1509b17a2cd9a2e74ce1e"
+      "key": "56451",
+      "songName": "[CS New Years 2027 Countdown ❄️] Seven Lions & Haliene - Cold as Snow",
+      "hash": "d9bf0ca7817b2012276adf85b86f501579e11e6d",
+      "levelid": "custom_level_d9bf0ca7817b2012276adf85b86f501579e11e6d"
     },
     {
-      "key": "563d9",
-      "songName": "SO87 - Marbles",
-      "hash": "fad844fa43516f9cfadb5da99678243084619e30",
-      "levelid": "custom_level_fad844fa43516f9cfadb5da99678243084619e30"
+      "key": "525ce",
+      "songName": "The Firm - Star Trekkin (1987)",
+      "hash": "9dd3120370f139ab2e8c7dd940eeadb701f17a61",
+      "levelid": "custom_level_9dd3120370f139ab2e8c7dd940eeadb701f17a61"
     },
     {
-      "key": "563dc",
-      "songName": "You Set Me Free - Unfaded Studios (ft. Nerea Mayor)",
-      "hash": "50e230829b430c22328788c99085d78ece6aaa79",
-      "levelid": "custom_level_50e230829b430c22328788c99085d78ece6aaa79"
+      "key": "5644c",
+      "songName": "Cha Cha Cha / Rim Tim Tagi Dim (Battle Mashup)",
+      "hash": "87974c38584adf55e8034b7c40d65d1639ffeb7e",
+      "levelid": "custom_level_87974c38584adf55e8034b7c40d65d1639ffeb7e"
     },
     {
-      "key": "5635a",
-      "songName": "[CS New Years 2027 Countdown ❄️] Altermis & takehirotei & Violet Delta - Christmas Slop (takehirotei \"omnigenre\" remix)",
-      "hash": "43d0fcbc3a128d4a7414494ce6867d178811d822",
-      "levelid": "custom_level_43d0fcbc3a128d4a7414494ce6867d178811d822"
+      "key": "5644d",
+      "songName": "PHYCO DREAMS",
+      "hash": "d9d822ea2ea0040aa0cfea8e60efb0c091d5dd34",
+      "levelid": "custom_level_d9d822ea2ea0040aa0cfea8e60efb0c091d5dd34"
     },
     {
-      "key": "563d8",
-      "songName": "yanito 932 aye",
-      "hash": "ef35cc6668cf34c1614b78fbb6ff7b854bf55d3f",
-      "levelid": "custom_level_ef35cc6668cf34c1614b78fbb6ff7b854bf55d3f"
+      "key": "5644b",
+      "songName": "[V4] t+pazolite - ma[χ]zo (ver.OPW)",
+      "hash": "21d35d484e5940c2792e42a0096a0d5740e096dc",
+      "levelid": "custom_level_21d35d484e5940c2792e42a0096a0d5740e096dc"
     },
     {
-      "key": "5638b",
-      "songName": "yukzen - untitled",
-      "hash": "eea5510ec60154dc89b00204a4308e41755bed90",
-      "levelid": "custom_level_eea5510ec60154dc89b00204a4308e41755bed90"
+      "key": "5644a",
+      "songName": "Said The Sky, ILLENIUM & Heather Sommer-When The Light Breaks",
+      "hash": "e9fdb42c50967f6a54ebe916a62d4ccabd7adf4c",
+      "levelid": "custom_level_e9fdb42c50967f6a54ebe916a62d4ccabd7adf4c"
     },
     {
-      "key": "563d2",
-      "songName": "The Paws Element - Стать котом (Become a Cat)",
-      "hash": "fa17673f350f567150f416ccca2768404dd0ee4a",
-      "levelid": "custom_level_fa17673f350f567150f416ccca2768404dd0ee4a"
+      "key": "56448",
+      "songName": "chouchou merged syrups. - Obsolete City of Noctiluca",
+      "hash": "181884b43c09aead3815f17079af8614dcac080e",
+      "levelid": "custom_level_181884b43c09aead3815f17079af8614dcac080e"
     },
     {
-      "key": "563cd",
-      "songName": "Illenium, William Black - My Own Advice (ft. Alana Springs)",
-      "hash": "60ed8d9c874fcb93337d13044e7e9d67b87d2150",
-      "levelid": "custom_level_60ed8d9c874fcb93337d13044e7e9d67b87d2150"
+      "key": "56447",
+      "songName": "Dance till you're dead",
+      "hash": "7ab5340a727400276802268c1c280465520b1faf",
+      "levelid": "custom_level_7ab5340a727400276802268c1c280465520b1faf"
+    },
+    {
+      "key": "56445",
+      "songName": "Memory - Sugarcult",
+      "hash": "553e1cc1011d110ee63ba107563d808ea52ad599",
+      "levelid": "custom_level_553e1cc1011d110ee63ba107563d808ea52ad599"
+    },
+    {
+      "key": "56444",
+      "songName": "freeway - below!",
+      "hash": "11f94a6a6ef230c8e90dd816f134863a0b7f45b6",
+      "levelid": "custom_level_11f94a6a6ef230c8e90dd816f134863a0b7f45b6"
+    },
+    {
+      "key": "56442",
+      "songName": "GYATT BUMPS",
+      "hash": "4c7e3358b49db80c6b74ac13e2900ca0e3edbcca",
+      "levelid": "custom_level_4c7e3358b49db80c6b74ac13e2900ca0e3edbcca"
+    },
+    {
+      "key": "5643c",
+      "songName": "Inno Dei Sommergibili",
+      "hash": "b89de0bdaaf44f5337f36e9b4be33375454cdb90",
+      "levelid": "custom_level_b89de0bdaaf44f5337f36e9b4be33375454cdb90"
+    },
+    {
+      "key": "5643a",
+      "songName": "Ahh It's Comeing Out ",
+      "hash": "d1ef5ac8b56d8829b03d21476b5b8e8d57c2a19b",
+      "levelid": "custom_level_d1ef5ac8b56d8829b03d21476b5b8e8d57c2a19b"
+    },
+    {
+      "key": "56438",
+      "songName": "Sigma Wort",
+      "hash": "1bfcf7183ef7181a65b36c7d80f6fb01c1f96b65",
+      "levelid": "custom_level_1bfcf7183ef7181a65b36c7d80f6fb01c1f96b65"
+    },
+    {
+      "key": "56435",
+      "songName": "god",
+      "hash": "ce8119e889e451cb0b588b6e8ada3886f53ac843",
+      "levelid": "custom_level_ce8119e889e451cb0b588b6e8ada3886f53ac843"
+    },
+    {
+      "key": "56434",
+      "songName": "Wisin y Yandel - Rakata",
+      "hash": "bed70763abd5ace2be64ca0dfa7a85ba2152ba0c",
+      "levelid": "custom_level_bed70763abd5ace2be64ca0dfa7a85ba2152ba0c"
+    },
+    {
+      "key": "56433",
+      "songName": "Charles - Taiko no Tatsujin: Drum 'n' Fun!",
+      "hash": "35793ef6b62629f402cd45e459cf24f3cacadd0b",
+      "levelid": "custom_level_35793ef6b62629f402cd45e459cf24f3cacadd0b"
+    },
+    {
+      "key": "56432",
+      "songName": "澤村 遥(釘宮理恵) - KONNANじゃないっ! (So Much More!)",
+      "hash": "0c5ce424e2e8cbb7f7188d734d51f43e19e2691f",
+      "levelid": "custom_level_0c5ce424e2e8cbb7f7188d734d51f43e19e2691f"
+    },
+    {
+      "key": "56431",
+      "songName": "Vieni a ballare in Puglia",
+      "hash": "c61c65c0cba765e72185c401ce7ae40a1ef26291",
+      "levelid": "custom_level_c61c65c0cba765e72185c401ce7ae40a1ef26291"
+    },
+    {
+      "key": "56430",
+      "songName": "Loneliness",
+      "hash": "7d870bfb21067a7a50d35fb1c7106ece5ac16a56",
+      "levelid": "custom_level_7d870bfb21067a7a50d35fb1c7106ece5ac16a56"
+    },
+    {
+      "key": "56415",
+      "songName": "Karel Svoboda - Královský Ples (Tři Oříšky Pro Popelku)",
+      "hash": "f26cce085cc48b3dccf76b7932d1480244b95aa5",
+      "levelid": "custom_level_f26cce085cc48b3dccf76b7932d1480244b95aa5"
+    },
+    {
+      "key": "56416",
+      "songName": "Devotion - Starchild",
+      "hash": "5fb1b1bb2d61b17d7c87a446e47ff8fdbd8f6cc2",
+      "levelid": "custom_level_5fb1b1bb2d61b17d7c87a446e47ff8fdbd8f6cc2"
     }
   ],
   "image": ""
