@@ -1,208 +1,256 @@
 {
-  "playlistTitle": "2026-12-10T15:18:47.745Z~2026-12-11T15:18:47.745Z",
+  "playlistTitle": "2026-12-11T15:18:48.157Z~2026-12-12T15:18:48.157Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-12-10T15:18:47.745Z and 2026-12-11T15:18:47.745Z",
+  "discripstion": "Maps published between 2026-12-11T15:18:48.157Z and 2026-12-12T15:18:48.157Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
+      "key": "56669",
+      "songName": "mosimosi 楽音",
+      "hash": "b25748b54cbc137e704d19594b084a3fb97a73e2",
+      "levelid": "custom_level_b25748b54cbc137e704d19594b084a3fb97a73e2"
+    },
+    {
+      "key": "5665f",
+      "songName": "[VNJS] TRAP CHICK - Ghost Train",
+      "hash": "9d002370a80e46a2c5a27b0ca2c4aef7c1f16490",
+      "levelid": "custom_level_9d002370a80e46a2c5a27b0ca2c4aef7c1f16490"
+    },
+    {
+      "key": "5665e",
+      "songName": "Bangarang",
+      "hash": "cfb40e3808b11eea10b2db83712b1072213818d2",
+      "levelid": "custom_level_cfb40e3808b11eea10b2db83712b1072213818d2"
+    },
+    {
+      "key": "5665d",
+      "songName": "Go! On!(Goddess of VictoryNIKKE)",
+      "hash": "3c210fa7364f2483ce15f936b8227f97940b4cb4",
+      "levelid": "custom_level_3c210fa7364f2483ce15f936b8227f97940b4cb4"
+    },
+    {
+      "key": "56656",
+      "songName": "Bo-down - レンタル de チョコボ - Rent-a-Chocobo",
+      "hash": "7a090dcb6eb14cd939e8d8f69b267e9f20dd0330",
+      "levelid": "custom_level_7a090dcb6eb14cd939e8d8f69b267e9f20dd0330"
+    },
+    {
+      "key": "56654",
+      "songName": "Camellia - Light it up",
+      "hash": "808e817980998a1c36b85e8e52f927e7c06a15a9",
+      "levelid": "custom_level_808e817980998a1c36b85e8e52f927e7c06a15a9"
+    },
+    {
+      "key": "56653",
+      "songName": "ギャラクシー☆ばばんがBang! (ギャラクシーエンジェルA OP)",
+      "hash": "7875c345b363365e8e7749a9ea5c5ed6b7f27b12",
+      "levelid": "custom_level_7875c345b363365e8e7749a9ea5c5ed6b7f27b12"
+    },
+    {
+      "key": "56652",
+      "songName": "fur:trash vs. coltrane - c u l8r on",
+      "hash": "512408ceffcf7d808f10117e5625d9fcecf5e193",
+      "levelid": "custom_level_512408ceffcf7d808f10117e5625d9fcecf5e193"
+    },
+    {
+      "key": "56651",
+      "songName": "クリスマスキャロルの頃には",
+      "hash": "b8905d823af771ed72d6731507396e06b6618c14",
+      "levelid": "custom_level_b8905d823af771ed72d6731507396e06b6618c14"
+    },
+    {
+      "key": "56650",
+      "songName": "Filletus - Exotic Tropic (Fitbeat)",
+      "hash": "ffb47583e723c61f65e35b0a1c6ffb8e3a254214",
+      "levelid": "custom_level_ffb47583e723c61f65e35b0a1c6ffb8e3a254214"
+    },
+    {
+      "key": "5664f",
+      "songName": "DJ Amuro - AA (Fitbeat)",
+      "hash": "5891fde954181afc877763d6e6a12c0a25bd6aa5",
+      "levelid": "custom_level_5891fde954181afc877763d6e6a12c0a25bd6aa5"
+    },
+    {
+      "key": "5662a",
+      "songName": "Dimrain47 - Forsaken Neon (Fitbeat Cut)",
+      "hash": "8ed34eeec6b0f38067eb45465ec71254bef2a4dc",
+      "levelid": "custom_level_8ed34eeec6b0f38067eb45465ec71254bef2a4dc"
+    },
+    {
+      "key": "56629",
+      "songName": "Dimrain47 - Operation Evolution (Fitbeat Cut)",
+      "hash": "123dfea356f75150dab7fa995a1f68c0813c5350",
+      "levelid": "custom_level_123dfea356f75150dab7fa995a1f68c0813c5350"
+    },
+    {
+      "key": "56628",
+      "songName": "DJ Aligator Project - The Whistle Song (Blow my Whistle Bitch) (Fitbeat)",
+      "hash": "5426c482538b0661a6e1ab4e6d32a6cc79404a7b",
+      "levelid": "custom_level_5426c482538b0661a6e1ab4e6d32a6cc79404a7b"
+    },
+    {
+      "key": "5664e",
+      "songName": "lapix - Come to Me (feat. Such)",
+      "hash": "13ff3c2c115c05fd267c7a2562c6bd7bc272a253",
+      "levelid": "custom_level_13ff3c2c115c05fd267c7a2562c6bd7bc272a253"
+    },
+    {
+      "key": "5664d",
+      "songName": "Call Me Mommy",
+      "hash": "ce1f5b4624402b723a9d8c31025eb2d3d7f8e595",
+      "levelid": "custom_level_ce1f5b4624402b723a9d8c31025eb2d3d7f8e595"
+    },
+    {
+      "key": "5664b",
+      "songName": "Waterflame - Final Battle",
+      "hash": "5399eb141bc50130346f11bc418b3495002ca705",
+      "levelid": "custom_level_5399eb141bc50130346f11bc418b3495002ca705"
+    },
+    {
+      "key": "5664a",
+      "songName": "Sol e Lua - kamaitachi",
+      "hash": "2ca883ef4e86c08be0e21a854e78477edc7faa90",
+      "levelid": "custom_level_2ca883ef4e86c08be0e21a854e78477edc7faa90"
+    },
+    {
+      "key": "56647",
+      "songName": "Perpetual Oscillations ",
+      "hash": "bea35dc65d6b2d90a4af4b83e7f1633d6f0ebe7c",
+      "levelid": "custom_level_bea35dc65d6b2d90a4af4b83e7f1633d6f0ebe7c"
+    },
+    {
+      "key": "56646",
+      "songName": "PURPLE KISS - Hate me, Hurt me, Love me",
+      "hash": "5133e426e9b1d4730cdeb2fed009b1c3a6150e38",
+      "levelid": "custom_level_5133e426e9b1d4730cdeb2fed009b1c3a6150e38"
+    },
+    {
+      "key": "56644",
+      "songName": "OH NOTHING",
+      "hash": "73ed96bfa09da5a79cadda50d3f2e67a6434a516",
+      "levelid": "custom_level_73ed96bfa09da5a79cadda50d3f2e67a6434a516"
+    },
+    {
+      "key": "56642",
+      "songName": "2hollis - 3",
+      "hash": "5b4c86fc3fcdf32def96b8962c9b06e191466199",
+      "levelid": "custom_level_5b4c86fc3fcdf32def96b8962c9b06e191466199"
+    },
+    {
+      "key": "56641",
+      "songName": "Ansambel Lojzeta Slaka - Čebelar",
+      "hash": "c85b2684679b241f5a7c89022044d3b9e35a34b2",
+      "levelid": "custom_level_c85b2684679b241f5a7c89022044d3b9e35a34b2"
+    },
+    {
+      "key": "5663f",
+      "songName": "[Feetsaber]Demon's shot (feat. demondice)",
+      "hash": "94450ecf590e6f53f320c14778d382e5dc8dd7a8",
+      "levelid": "custom_level_94450ecf590e6f53f320c14778d382e5dc8dd7a8"
+    },
+    {
+      "key": "5663b",
+      "songName": "Ye - OUT OF MY MIND",
+      "hash": "9c8150c53acb260c19ae472e116c62764c37fe35",
+      "levelid": "custom_level_9c8150c53acb260c19ae472e116c62764c37fe35"
+    },
+    {
+      "key": "56638",
+      "songName": "[Vivify] [8 Lane] Subway Surfers - Main Theme",
+      "hash": "3931f33d8c1a31577c0445cc353bb8992cee5512",
+      "levelid": "custom_level_3931f33d8c1a31577c0445cc353bb8992cee5512"
+    },
+    {
+      "key": "56635",
+      "songName": "zelda koriri forest better noodle extention",
+      "hash": "9c363c4f7b00f83da9c41b70c8541bfed5834e7e",
+      "levelid": "custom_level_9c363c4f7b00f83da9c41b70c8541bfed5834e7e"
+    },
+    {
+      "key": "56634",
+      "songName": "Apoplexy - Bee Hunter (Heliopolis)",
+      "hash": "6b913c9cde4ce5766c0fe6b6ee39ad6c8ba70e72",
+      "levelid": "custom_level_6b913c9cde4ce5766c0fe6b6ee39ad6c8ba70e72"
+    },
+    {
+      "key": "56630",
+      "songName": "Wonderpunch - Xustroller",
+      "hash": "b93deeeed69b5ee87b2410b1eb3267759d130ddb",
+      "levelid": "custom_level_b93deeeed69b5ee87b2410b1eb3267759d130ddb"
+    },
+    {
+      "key": "5662e",
+      "songName": "RAP FREESTYLE - ANONYMOUS EMBER",
+      "hash": "b3a594ef04b63263dae75570adcf4d8c8855f99a",
+      "levelid": "custom_level_b3a594ef04b63263dae75570adcf4d8c8855f99a"
+    },
+    {
+      "key": "5662c",
+      "songName": "Sub001 - Rose Glass (feat. Ginko)",
+      "hash": "ed3be8df6c942599c51f9b36a6e613c08835f3af",
+      "levelid": "custom_level_ed3be8df6c942599c51f9b36a6e613c08835f3af"
+    },
+    {
+      "key": "5662d",
+      "songName": "Abiura di me",
+      "hash": "62fb6ae82cbdb7477c510c26a5845f9f538003b6",
+      "levelid": "custom_level_62fb6ae82cbdb7477c510c26a5845f9f538003b6"
+    },
+    {
+      "key": "56624",
+      "songName": "[Vivify] INVISIBLE - Duran Duran ",
+      "hash": "ad59cf868380e45f6b06e10dfd593197dea0f83a",
+      "levelid": "custom_level_ad59cf868380e45f6b06e10dfd593197dea0f83a"
+    },
+    {
+      "key": "56625",
+      "songName": "Жужжалка76",
+      "hash": "904f298791e02ab67e81ac0cfa821c771f7cc275",
+      "levelid": "custom_level_904f298791e02ab67e81ac0cfa821c771f7cc275"
+    },
+    {
+      "key": "56623",
+      "songName": "Tanger - BIKE",
+      "hash": "6662085a6ee2fd67e4bce70d3e7b8e3bf8590194",
+      "levelid": "custom_level_6662085a6ee2fd67e4bce70d3e7b8e3bf8590194"
+    },
+    {
+      "key": "565cf",
+      "songName": "Ninajirachi - Infohazard",
+      "hash": "061cbb60a83aa5d74cd6544e2a8cdb54c6848ed7",
+      "levelid": "custom_level_061cbb60a83aa5d74cd6544e2a8cdb54c6848ed7"
+    },
+    {
+      "key": "56622",
+      "songName": "The Chemical Brothers - Go (V4)",
+      "hash": "875529d66dd0bf03250d4b20cd035e1961775d13",
+      "levelid": "custom_level_875529d66dd0bf03250d4b20cd035e1961775d13"
+    },
+    {
+      "key": "5661c",
+      "songName": "エンドロール feat. Htn - Raz",
+      "hash": "089d0c3dc64193a32ca3e54f5f37d6cbb5b705e5",
+      "levelid": "custom_level_089d0c3dc64193a32ca3e54f5f37d6cbb5b705e5"
+    },
+    {
+      "key": "5661f",
+      "songName": "Ei in a Fire",
+      "hash": "432d98e3424f7995aa573b7131fe92d3534dade7",
+      "levelid": "custom_level_432d98e3424f7995aa573b7131fe92d3534dade7"
+    },
+    {
+      "key": "5661e",
+      "songName": "分かっちゃいないね - covered by ヰ世界情緒(Isekaijoucho)",
+      "hash": "503bfde4bb2db57d1357b33b3e25401a4cc461de",
+      "levelid": "custom_level_503bfde4bb2db57d1357b33b3e25401a4cc461de"
+    },
+    {
       "key": "5661b",
       "songName": "Higher",
-      "hash": "199c8c948b00776f6379522741c209481a56cc48",
-      "levelid": "custom_level_199c8c948b00776f6379522741c209481a56cc48"
-    },
-    {
-      "key": "5661a",
-      "songName": " We R Who We R - Kesha",
-      "hash": "2cae0bd75972b70d4a9c2538e416c44df2ad724a",
-      "levelid": "custom_level_2cae0bd75972b70d4a9c2538e416c44df2ad724a"
-    },
-    {
-      "key": "5660a",
-      "songName": "Arata Iiyoshi & Atsuhiro Ishizuna - Friend Area ~ Swamp (From \"Pokémon Mystery Dungeon: Red Rescue Team\")",
-      "hash": "bd717239214e4b1a21680cd711d1a98e5a223add",
-      "levelid": "custom_level_bd717239214e4b1a21680cd711d1a98e5a223add"
-    },
-    {
-      "key": "56608",
-      "songName": "Arata Iiyoshi & Atsuhiro Ishizuna - Sky Tower (From \"Pokémon Mystery Dungeon: Blue Rescue Team\")",
-      "hash": "1a53920f45f688d7314a91ff05eca28d03efc44c",
-      "levelid": "custom_level_1a53920f45f688d7314a91ff05eca28d03efc44c"
-    },
-    {
-      "key": "56607",
-      "songName": "Arata Iiyoshi & Atsuhiro Ishizuna - Great Canyon (From \"Pokémon Mystery Dungeon: Red Rescue Team\")",
-      "hash": "d55ec35c721fadebbb9f64b9fbade028de846798",
-      "levelid": "custom_level_d55ec35c721fadebbb9f64b9fbade028de846798"
-    },
-    {
-      "key": "56619",
-      "songName": "Wicsur - РЫЦАРЬ (KNIGHT) (SNIPPET)",
-      "hash": "006208bb98e49f30f4fd461fbc919d8cffc89bba",
-      "levelid": "custom_level_006208bb98e49f30f4fd461fbc919d8cffc89bba"
-    },
-    {
-      "key": "56618",
-      "songName": "SnowHalation （covered by MillionProduction",
-      "hash": "1ba859472f45fc5d9efe892242d2b732753d5906",
-      "levelid": "custom_level_1ba859472f45fc5d9efe892242d2b732753d5906"
-    },
-    {
-      "key": "56616",
-      "songName": "HIGHER - Atatakai Suizokukan feat. Hatsune Miku",
-      "hash": "f88a76da9d8df836005e30519107c7960bb999d1",
-      "levelid": "custom_level_f88a76da9d8df836005e30519107c7960bb999d1"
-    },
-    {
-      "key": "56613",
-      "songName": "はっぴぃ・くえすちょん (ギャラクシーエンジェルZ ED)",
-      "hash": "bf97457ba526f2e25dd9e99b5ae727e767f49f85",
-      "levelid": "custom_level_bf97457ba526f2e25dd9e99b5ae727e767f49f85"
-    },
-    {
-      "key": "56606",
-      "songName": "My December",
-      "hash": "abb0ee88131c3640391c5ace1852021627186b18",
-      "levelid": "custom_level_abb0ee88131c3640391c5ace1852021627186b18"
-    },
-    {
-      "key": "56603",
-      "songName": "Bo Burnham- 1985  (Poodles  Wide Pauls and Bloqs)",
-      "hash": "01faa31be327ce7682f90f0cd370dc028bfaf9a4",
-      "levelid": "custom_level_01faa31be327ce7682f90f0cd370dc028bfaf9a4"
-    },
-    {
-      "key": "56602",
-      "songName": "chiikawa morning excercise dance",
-      "hash": "7ed757a3247e8a69dca89ebf5541005b1a11729f",
-      "levelid": "custom_level_7ed757a3247e8a69dca89ebf5541005b1a11729f"
-    },
-    {
-      "key": "56600",
-      "songName": "kets4eki & nostgov - party addict ",
-      "hash": "6bcbdf80a6e2a2d5b07bece376f0552a165a6996",
-      "levelid": "custom_level_6bcbdf80a6e2a2d5b07bece376f0552a165a6996"
-    },
-    {
-      "key": "565ff",
-      "songName": "eastinanddopey sings delirium",
-      "hash": "2cba0daaca2e3cf28e4598a5ba7a2a46a82f5d06",
-      "levelid": "custom_level_2cba0daaca2e3cf28e4598a5ba7a2a46a82f5d06"
-    },
-    {
-      "key": "565fe",
-      "songName": "DND",
-      "hash": "8f342edd3759764dc8dfd2cc7fb0295d295ffe55",
-      "levelid": "custom_level_8f342edd3759764dc8dfd2cc7fb0295d295ffe55"
-    },
-    {
-      "key": "565fd",
-      "songName": "Paul McCartney - Wonderful Christmastime (tiktok edit)",
-      "hash": "f58f5e072a0b6901b8bb47ba390c6c79d86322f0",
-      "levelid": "custom_level_f58f5e072a0b6901b8bb47ba390c6c79d86322f0"
-    },
-    {
-      "key": "565fb",
-      "songName": "Hi Hi",
-      "hash": "b51b382275c524f96b962fb61bc26f443541a905",
-      "levelid": "custom_level_b51b382275c524f96b962fb61bc26f443541a905"
-    },
-    {
-      "key": "565f9",
-      "songName": "[SP] Okinpo.... ochinpo?",
-      "hash": "1f5a027138c63a843508f5dbd96272e948171597",
-      "levelid": "custom_level_1f5a027138c63a843508f5dbd96272e948171597"
-    },
-    {
-      "key": "565f8",
-      "songName": "Dreaming Sheep",
-      "hash": "5e242d77145e236e73fe0790e894ec5452e77c19",
-      "levelid": "custom_level_5e242d77145e236e73fe0790e894ec5452e77c19"
-    },
-    {
-      "key": "565f6",
-      "songName": "montegam bombo",
-      "hash": "f268fb28f2b9e1346dda957c37d17fc9f1bd35ae",
-      "levelid": "custom_level_f268fb28f2b9e1346dda957c37d17fc9f1bd35ae"
-    },
-    {
-      "key": "565f5",
-      "songName": "SpeedPartyOnPublic",
-      "hash": "4fc99c605bc86c578462bd7e173f3d97bb9669ca",
-      "levelid": "custom_level_4fc99c605bc86c578462bd7e173f3d97bb9669ca"
-    },
-    {
-      "key": "565f3",
-      "songName": "[3 Years Mapping!!] Daniel Seavey - Love's A Gun",
-      "hash": "d1259b3fdbdd44786bddb5727ef6ebd4ecdaa356",
-      "levelid": "custom_level_d1259b3fdbdd44786bddb5727ef6ebd4ecdaa356"
-    },
-    {
-      "key": "565f2",
-      "songName": "[CS New Years 2027 Countdown :snowflake:] Sia - Candy Cane Lane",
-      "hash": "82da658bd131746f7b2ad7d7104c4deb45ba5176",
-      "levelid": "custom_level_82da658bd131746f7b2ad7d7104c4deb45ba5176"
-    },
-    {
-      "key": "565f1",
-      "songName": "ABC - Polyphia & Sophia Black",
-      "hash": "e830f52e087cc504eeefbce99536bb78a7e3dcab",
-      "levelid": "custom_level_e830f52e087cc504eeefbce99536bb78a7e3dcab"
-    },
-    {
-      "key": "565ef",
-      "songName": "What The Fuck Is Ustempo",
-      "hash": "2e73e3b09a72f51338bd7c90178bed73b41aea6a",
-      "levelid": "custom_level_2e73e3b09a72f51338bd7c90178bed73b41aea6a"
-    },
-    {
-      "key": "565ee",
-      "songName": "Colors -  Jake Llaguno",
-      "hash": "fc93827061ba3d923711456b130fe75cf50b4814",
-      "levelid": "custom_level_fc93827061ba3d923711456b130fe75cf50b4814"
-    },
-    {
-      "key": "565ec",
-      "songName": "Slayyyter - Purrr",
-      "hash": "d580b7cb76f7b1a32a71d3bc56d307efe0a0f9d9",
-      "levelid": "custom_level_d580b7cb76f7b1a32a71d3bc56d307efe0a0f9d9"
-    },
-    {
-      "key": "565e3",
-      "songName": "Gary",
-      "hash": "45184eeee9350fd9431fd926e7c4dcb16b72f251",
-      "levelid": "custom_level_45184eeee9350fd9431fd926e7c4dcb16b72f251"
-    },
-    {
-      "key": "565e4",
-      "songName": "What I Want",
-      "hash": "ad1a6593717a5b66e3eac3525c8ce7684d4f680e",
-      "levelid": "custom_level_ad1a6593717a5b66e3eac3525c8ce7684d4f680e"
-    },
-    {
-      "key": "565e1",
-      "songName": "HALL OF THE MOUNTAIN KING",
-      "hash": "2471347188921194e29e1f44c24d1e8334902a8a",
-      "levelid": "custom_level_2471347188921194e29e1f44c24d1e8334902a8a"
-    },
-    {
-      "key": "565e0",
-      "songName": "Gram - THE END",
-      "hash": "1392d35d774811ccdf94e5c6b3ebdca599d81cc8",
-      "levelid": "custom_level_1392d35d774811ccdf94e5c6b3ebdca599d81cc8"
-    },
-    {
-      "key": "565df",
-      "songName": "ONLY",
-      "hash": "f9f7aabb5c06bcdaeb2e50b54ceb7c41d4769e30",
-      "levelid": "custom_level_f9f7aabb5c06bcdaeb2e50b54ceb7c41d4769e30"
-    },
-    {
-      "key": "565de",
-      "songName": " JADE - Angel Of My Dreams",
-      "hash": "ed60bc7be15dc20cf15b330c43dbaa8b401f2c2a",
-      "levelid": "custom_level_ed60bc7be15dc20cf15b330c43dbaa8b401f2c2a"
+      "hash": "e6816b0fd447ef73282d3be097fd2bb3b36f78e7",
+      "levelid": "custom_level_e6816b0fd447ef73282d3be097fd2bb3b36f78e7"
     }
   ],
   "image": ""
