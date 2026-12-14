@@ -1,238 +1,244 @@
 {
-  "playlistTitle": "2026-12-12T15:18:47.888Z~2026-12-13T15:18:47.888Z",
+  "playlistTitle": "2026-12-13T15:18:48.670Z~2026-12-14T15:18:48.670Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-12-12T15:18:47.888Z and 2026-12-13T15:18:47.888Z",
+  "discripstion": "Maps published between 2026-12-13T15:18:48.670Z and 2026-12-14T15:18:48.670Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
-      "key": "566d8",
-      "songName": "Flower Man x I dont play bout you",
-      "hash": "0bab3021097cc2954095f988cd4b3f3e0c020c51",
-      "levelid": "custom_level_0bab3021097cc2954095f988cd4b3f3e0c020c51"
+      "key": "5671e",
+      "songName": "[QUEUE] Kelly Clarkson - Underneath The Tree",
+      "hash": "31b55c65207c0841b68d5c7c61fc618dc71be3f9",
+      "levelid": "custom_level_31b55c65207c0841b68d5c7c61fc618dc71be3f9"
     },
     {
-      "key": "566d6",
+      "key": "5671d",
+      "songName": "君を守る光",
+      "hash": "364c3c60e8b9e12f47b256006de19be1291d43b2",
+      "levelid": "custom_level_364c3c60e8b9e12f47b256006de19be1291d43b2"
+    },
+    {
+      "key": "56718",
+      "songName": "SuperM - Jopping",
+      "hash": "4713d18955f1cf13d69ef4e7802d6856c3cd6410",
+      "levelid": "custom_level_4713d18955f1cf13d69ef4e7802d6856c3cd6410"
+    },
+    {
+      "key": "56719",
+      "songName": "Italo Disco",
+      "hash": "b7c28eaf70dbbec45637bf3d556e08db5b02755c",
+      "levelid": "custom_level_b7c28eaf70dbbec45637bf3d556e08db5b02755c"
+    },
+    {
+      "key": "56716",
+      "songName": "Stagestruck (nolanLMOA's \"Shooters in Detroit\" Bootleg)",
+      "hash": "f7f4532254738218331f8961bbd8581585df18ca",
+      "levelid": "custom_level_f7f4532254738218331f8961bbd8581585df18ca"
+    },
+    {
+      "key": "56710",
+      "songName": "The Clarion Call -Last Kingdom - (GODDESS OF VICTORY NIKKE)",
+      "hash": "f1961c2f22f181c6497f4482755fa2181b4fe154",
+      "levelid": "custom_level_f1961c2f22f181c6497f4482755fa2181b4fe154"
+    },
+    {
+      "key": "56715",
+      "songName": "Blackmusica - Ritorno Da Te",
+      "hash": "7a9d8fe2531cc1c33986648dbb3495f1f8e7ca05",
+      "levelid": "custom_level_7a9d8fe2531cc1c33986648dbb3495f1f8e7ca05"
+    },
+    {
+      "key": "56712",
+      "songName": "エンジェル★うっきー (ギャラクシーエンジェルAA OP)",
+      "hash": "bd49c62400d65ad0408a2b1b0e1e19730086322a",
+      "levelid": "custom_level_bd49c62400d65ad0408a2b1b0e1e19730086322a"
+    },
+    {
+      "key": "5670f",
+      "songName": "sdf",
+      "hash": "09f48459efbbe83febda53ffc77b3cb467a61454",
+      "levelid": "custom_level_09f48459efbbe83febda53ffc77b3cb467a61454"
+    },
+    {
+      "key": "5670e",
+      "songName": "What's a good last song??",
+      "hash": "956b2c575354d31301829c4a2d4bd8b75714af37",
+      "levelid": "custom_level_956b2c575354d31301829c4a2d4bd8b75714af37"
+    },
+    {
+      "key": "5670c",
+      "songName": "FREAK-  NUEKI, TOLCHONOV",
+      "hash": "47527caed5dacc49984a337a2654569cbb67f6dc",
+      "levelid": "custom_level_47527caed5dacc49984a337a2654569cbb67f6dc"
+    },
+    {
+      "key": "5670b",
+      "songName": "HEATWAVE",
+      "hash": "ce916f37bf56d3c000faf8531fbf68d53e0299d1",
+      "levelid": "custom_level_ce916f37bf56d3c000faf8531fbf68d53e0299d1"
+    },
+    {
+      "key": "5670a",
+      "songName": "Aiohbahn+81 - DEMON'S SHOT (feat. DEMONDICE)",
+      "hash": "7bee4f24b6cc9aa7494a11b38ad6c68d02fbe2bd",
+      "levelid": "custom_level_7bee4f24b6cc9aa7494a11b38ad6c68d02fbe2bd"
+    },
+    {
+      "key": "56708",
+      "songName": "Wooden - CLOSE YOUR EYES",
+      "hash": "b5ec6638b0131891d5c39b382a3c964a7d106219",
+      "levelid": "custom_level_b5ec6638b0131891d5c39b382a3c964a7d106219"
+    },
+    {
+      "key": "56706",
+      "songName": "El Chapulin",
+      "hash": "92bdad5aad72c99bb3028e203926e19671ef956a",
+      "levelid": "custom_level_92bdad5aad72c99bb3028e203926e19671ef956a"
+    },
+    {
+      "key": "56705",
+      "songName": "[CS New Years 2027 Countdown ❄️] AAAA - The Daily Life of a Rookie Santa",
+      "hash": "8616c57e95caaf1d49294d3c0de1c3c7c2f69aff",
+      "levelid": "custom_level_8616c57e95caaf1d49294d3c0de1c3c7c2f69aff"
+    },
+    {
+      "key": "56704",
+      "songName": "Dau Hao Mon (Remix) - Tu Tu (ft. VuNhann)",
+      "hash": "f41e8c0b0998a350dccb3c8139c525d47064a92e",
+      "levelid": "custom_level_f41e8c0b0998a350dccb3c8139c525d47064a92e"
+    },
+    {
+      "key": "56703",
+      "songName": "Rock Burwell - Love Is In The Air, Pt. 1",
+      "hash": "03d0563caa19bca99736c1a2c547b8d7a0f828b0",
+      "levelid": "custom_level_03d0563caa19bca99736c1a2c547b8d7a0f828b0"
+    },
+    {
+      "key": "566f4",
+      "songName": "i wanna burger hee hee phonk",
+      "hash": "dfdaa90c2eb06fecae7d030b862bb53495720798",
+      "levelid": "custom_level_dfdaa90c2eb06fecae7d030b862bb53495720798"
+    },
+    {
+      "key": "566f3",
+      "songName": "A Fools Moon Night - Koxx",
+      "hash": "4d8279643396138d8f32ce932842f31dd9027ab7",
+      "levelid": "custom_level_4d8279643396138d8f32ce932842f31dd9027ab7"
+    },
+    {
+      "key": "566f2",
+      "songName": "SON6FORMYD34TH - STAKILLAZ",
+      "hash": "aedc809d467c3447120fab6e44cd2a96f3c45024",
+      "levelid": "custom_level_aedc809d467c3447120fab6e44cd2a96f3c45024"
+    },
+    {
+      "key": "566f1",
+      "songName": "Tau",
+      "hash": "eb8a9812855bbeb8454806de62dec13cb2948d0b",
+      "levelid": "custom_level_eb8a9812855bbeb8454806de62dec13cb2948d0b"
+    },
+    {
+      "key": "566f0",
+      "songName": "FRIES AND ACU FOR TOP1",
+      "hash": "716faf5fca8366cb85d157c3e567b6b63ecd188b",
+      "levelid": "custom_level_716faf5fca8366cb85d157c3e567b6b63ecd188b"
+    },
+    {
+      "key": "566ec",
+      "songName": "again and again",
+      "hash": "2290174d7a66d5dd2313b053b5593db84916d060",
+      "levelid": "custom_level_2290174d7a66d5dd2313b053b5593db84916d060"
+    },
+    {
+      "key": "566ea",
+      "songName": "Robert Tepper - No Easy Way Out (From \"Rocky IV\" Soundtrack)",
+      "hash": "3cde7ec7f06a3c33e2d055d46b7d7762693f2909",
+      "levelid": "custom_level_3cde7ec7f06a3c33e2d055d46b7d7762693f2909"
+    },
+    {
+      "key": "566e9",
+      "songName": "ACU BUT IMPOSSIBLE",
+      "hash": "1bd858aedc3c9a836a98db2b297ccb5cefda50a0",
+      "levelid": "custom_level_1bd858aedc3c9a836a98db2b297ccb5cefda50a0"
+    },
+    {
+      "key": "566e6",
+      "songName": "SCHIZOTEKK.",
+      "hash": "7e5ac9733cfac1a9ca898e6a67bc7c0fd871c918",
+      "levelid": "custom_level_7e5ac9733cfac1a9ca898e6a67bc7c0fd871c918"
+    },
+    {
+      "key": "566e4",
+      "songName": "12 leaky windows",
+      "hash": "48f691c5a59724d60ab95ce2c546eab0b6f974d1",
+      "levelid": "custom_level_48f691c5a59724d60ab95ce2c546eab0b6f974d1"
+    },
+    {
+      "key": "566e3",
+      "songName": "カウントダウンラブ-I'm a Cutie Finder",
+      "hash": "e3efc5a75bce4b9dd7ed4943ff71b30d0476e97a",
+      "levelid": "custom_level_e3efc5a75bce4b9dd7ed4943ff71b30d0476e97a"
+    },
+    {
+      "key": "566dd",
+      "songName": "SMK - Climax (Fitbeat Cut)",
+      "hash": "ce3255dc9c155fe34b3418cb95fdad991c38c6bf",
+      "levelid": "custom_level_ce3255dc9c155fe34b3418cb95fdad991c38c6bf"
+    },
+    {
+      "key": "566df",
+      "songName": "Filletus - Belt Deluxe (Fitbeat)",
+      "hash": "86cccdeeee679a975e00eca430a5182b68eeb4a6",
+      "levelid": "custom_level_86cccdeeee679a975e00eca430a5182b68eeb4a6"
+    },
+    {
+      "key": "566de",
+      "songName": "Sanxion7 - Rainspark (Fitbeat)",
+      "hash": "c0a8885594c193a12845c9f9d87a44e4b10b0c96",
+      "levelid": "custom_level_c0a8885594c193a12845c9f9d87a44e4b10b0c96"
+    },
+    {
+      "key": "566e1",
+      "songName": "claude's plan",
+      "hash": "81c7367d8f15ba47d267421efc14bcee0ee85368",
+      "levelid": "custom_level_81c7367d8f15ba47d267421efc14bcee0ee85368"
+    },
+    {
+      "key": "566e0",
+      "songName": "Patrick Sébastien - Toc toc (bass boosted & slowed)",
+      "hash": "22aa376b83119e273949f5cb557e5dbcd196cbe4",
+      "levelid": "custom_level_22aa376b83119e273949f5cb557e5dbcd196cbe4"
+    },
+    {
+      "key": "566dc",
+      "songName": "Why does this always happen",
+      "hash": "db8256a39e1d0fc21774bdbd770fc034621c5f6a",
+      "levelid": "custom_level_db8256a39e1d0fc21774bdbd770fc034621c5f6a"
+    },
+    {
+      "key": "566db",
+      "songName": "Azari - Nightmare",
+      "hash": "f7a6ab46aa1d47112e37df57439b5fb6bf44f220",
+      "levelid": "custom_level_f7a6ab46aa1d47112e37df57439b5fb6bf44f220"
+    },
+    {
+      "key": "566d9",
+      "songName": "Larping the Rooms (Looping the rooms Remix)",
+      "hash": "08456904a63bd138b0e4ed487a5094c2105a6c1e",
+      "levelid": "custom_level_08456904a63bd138b0e4ed487a5094c2105a6c1e"
+    },
+    {
+      "key": "566da",
       "songName": "Snakeclare",
-      "hash": "ba6fb716c352ce7fdf2753fa47ab269c60657f4c",
-      "levelid": "custom_level_ba6fb716c352ce7fdf2753fa47ab269c60657f4c"
+      "hash": "5afc6156328fb7f3cb174435b06fe248e536558a",
+      "levelid": "custom_level_5afc6156328fb7f3cb174435b06fe248e536558a"
     },
     {
-      "key": "566d3",
-      "songName": "Goblins From Mars - King Taco",
-      "hash": "e849b5821998f44ce26569cdd5d0d1f5b1a8fd0d",
-      "levelid": "custom_level_e849b5821998f44ce26569cdd5d0d1f5b1a8fd0d"
-    },
-    {
-      "key": "566d1",
-      "songName": "オレンジ色の空",
-      "hash": "7df31911b45db73b2e5c2e5fc92c260c4c33439f",
-      "levelid": "custom_level_7df31911b45db73b2e5c2e5fc92c260c4c33439f"
-    },
-    {
-      "key": "566d0",
-      "songName": "Kyles mom is a big fat bitch",
-      "hash": "239fdae971c423e4c6ebe550eae830557ae8a3f3",
-      "levelid": "custom_level_239fdae971c423e4c6ebe550eae830557ae8a3f3"
-    },
-    {
-      "key": "566cf",
-      "songName": "铁花飞 - Mili、塞壬唱片-MSR",
-      "hash": "ab8a30d6c963d5c39a52eeaaa0866b73e8222e15",
-      "levelid": "custom_level_ab8a30d6c963d5c39a52eeaaa0866b73e8222e15"
-    },
-    {
-      "key": "566ce",
-      "songName": "Khob Khun Na (Thanks) - Solar【ARP】",
-      "hash": "267a7b5e3d76e1fda54160e2a7dc7c03bde7f11d",
-      "levelid": "custom_level_267a7b5e3d76e1fda54160e2a7dc7c03bde7f11d"
-    },
-    {
-      "key": "566cd",
-      "songName": "Isolation",
-      "hash": "0d0adc64b4df83372eda8e09591b9e11c981b40f",
-      "levelid": "custom_level_0d0adc64b4df83372eda8e09591b9e11c981b40f"
-    },
-    {
-      "key": "566c9",
-      "songName": "chaos eater",
-      "hash": "65e36a0ee134105cf30c560bf1ff136d9dd84f70",
-      "levelid": "custom_level_65e36a0ee134105cf30c560bf1ff136d9dd84f70"
-    },
-    {
-      "key": "566b8",
-      "songName": "All you can hope for now are the scars to show for it - STOMACH BOOK",
-      "hash": "cf8a44b1e6bb66789131250b5b4408f7e93bb6d6",
-      "levelid": "custom_level_cf8a44b1e6bb66789131250b5b4408f7e93bb6d6"
-    },
-    {
-      "key": "56688",
-      "songName": "PARIS PLATYNOV -  TWÓJ STARY FREE STYLE",
-      "hash": "3f52700cc34d53e1ad367446056308d14b2f8317",
-      "levelid": "custom_level_3f52700cc34d53e1ad367446056308d14b2f8317"
-    },
-    {
-      "key": "566ab",
-      "songName": "エンジェルわっしょい! (ギャラクシーエンジェルA ED)",
-      "hash": "6e135f3b6f5ef62100e4375232911876e421d14a",
-      "levelid": "custom_level_6e135f3b6f5ef62100e4375232911876e421d14a"
-    },
-    {
-      "key": "56698",
-      "songName": "KNEECAP - Get Your Brits Out",
-      "hash": "38edfa0d4e126de4ee86b93f844f0a7f34174aaf",
-      "levelid": "custom_level_38edfa0d4e126de4ee86b93f844f0a7f34174aaf"
-    },
-    {
-      "key": "566a8",
-      "songName": "カラルの月 (Caral no tsuki) 猫叉劇団",
-      "hash": "1771fa9ea5e034be410478d9839f911a51f80e25",
-      "levelid": "custom_level_1771fa9ea5e034be410478d9839f911a51f80e25"
-    },
-    {
-      "key": "566a5",
-      "songName": "#jerseyclub",
-      "hash": "a31d3798b9e174a8fd1379712b62bb661682fd91",
-      "levelid": "custom_level_a31d3798b9e174a8fd1379712b62bb661682fd91"
-    },
-    {
-      "key": "566a4",
-      "songName": "What happens if you open the window at -60°C/-76°F (Yakutia, Russia)",
-      "hash": "c30fd5d3877beeba08553f9f8fcaf3da488e4cd7",
-      "levelid": "custom_level_c30fd5d3877beeba08553f9f8fcaf3da488e4cd7"
-    },
-    {
-      "key": "566a2",
-      "songName": "TGIF - GlorRilla",
-      "hash": "eb1c8ec508193648c42b34a3b6ee41559d9c7b72",
-      "levelid": "custom_level_eb1c8ec508193648c42b34a3b6ee41559d9c7b72"
-    },
-    {
-      "key": "566a1",
-      "songName": "BrunuhVille - Prince of Skyguard",
-      "hash": "ba8a67eb99af6053dca3aed58037769a972d59f5",
-      "levelid": "custom_level_ba8a67eb99af6053dca3aed58037769a972d59f5"
-    },
-    {
-      "key": "566a0",
-      "songName": "I should be over this by now",
-      "hash": "36f5a91f0e36a1d1379ea209ee08e01333d03832",
-      "levelid": "custom_level_36f5a91f0e36a1d1379ea209ee08e01333d03832"
-    },
-    {
-      "key": "5669e",
-      "songName": "dive to the heart - pov porter robinson tells you to get a job",
-      "hash": "670ea1e75a2c281452be54528dcf733f1c726f0b",
-      "levelid": "custom_level_670ea1e75a2c281452be54528dcf733f1c726f0b"
-    },
-    {
-      "key": "5669d",
-      "songName": " Szkarłatne serce - ANGUISH, zyzek, ily",
-      "hash": "12e16ba757f37e0c875a48dfa9c11b8eee2d6857",
-      "levelid": "custom_level_12e16ba757f37e0c875a48dfa9c11b8eee2d6857"
-    },
-    {
-      "key": "56699",
-      "songName": "[LOOPED INTRO] Say You Love Me, One More Time",
-      "hash": "94d91583d692f2d7d83658e20ee2133597904ecb",
-      "levelid": "custom_level_94d91583d692f2d7d83658e20ee2133597904ecb"
-    },
-    {
-      "key": "56695",
-      "songName": "beabadoobee - coffee",
-      "hash": "8de05e1765adf8fced5b87920ec81b247d618f5e",
-      "levelid": "custom_level_8de05e1765adf8fced5b87920ec81b247d618f5e"
-    },
-    {
-      "key": "56694",
-      "songName": "COPYCAT - Tiffany Day",
-      "hash": "dbab100c4ca23acfd0a9a121f159a840e5863adf",
-      "levelid": "custom_level_dbab100c4ca23acfd0a9a121f159a840e5863adf"
-    },
-    {
-      "key": "56693",
-      "songName": "MALICE MIZER - au revoir",
-      "hash": "99906e91b2542498b23f46819435d9e399774b58",
-      "levelid": "custom_level_99906e91b2542498b23f46819435d9e399774b58"
-    },
-    {
-      "key": "56686",
-      "songName": "[CS New Years 2027 Countdown ❄️] AiSS vs. 华牧狸 w/ 夜輪 ft. 結月ゆかり- I’ll do my best again this year—aiming for a \"snowy, Merry Christmas\"!!",
-      "hash": "22e195623f6d12da84b0f19c0e8653721d3370d7",
-      "levelid": "custom_level_22e195623f6d12da84b0f19c0e8653721d3370d7"
-    },
-    {
-      "key": "5668c",
-      "songName": "BLACK MASS - DRUNKEN GODDESS REFLUX OST",
-      "hash": "cda56695e40145e84b8b688fe8410802a4be9753",
-      "levelid": "custom_level_cda56695e40145e84b8b688fe8410802a4be9753"
-    },
-    {
-      "key": "5668b",
-      "songName": "I got in to the server with eastinanddopey  (TfSRoze)",
-      "hash": "c67ad1952662245cc4514cb5fb04f15d49313bf5",
-      "levelid": "custom_level_c67ad1952662245cc4514cb5fb04f15d49313bf5"
-    },
-    {
-      "key": "5668a",
-      "songName": "in this town everybody goes out partying except me",
-      "hash": "91b7fee7691bb45aa1b8cec275d6c85be0c2dc75",
-      "levelid": "custom_level_91b7fee7691bb45aa1b8cec275d6c85be0c2dc75"
-    },
-    {
-      "key": "56689",
-      "songName": "Luu Nien (Remix) - Nguyen Dinh Vu",
-      "hash": "49e04d960d6a5d4e3713ec86a416f7a3536184fc",
-      "levelid": "custom_level_49e04d960d6a5d4e3713ec86a416f7a3536184fc"
-    },
-    {
-      "key": "56687",
-      "songName": "Haló ty kokote",
-      "hash": "4c25e9281df475b7cc85167e8ab99cdbc8e3a60a",
-      "levelid": "custom_level_4c25e9281df475b7cc85167e8ab99cdbc8e3a60a"
-    },
-    {
-      "key": "5667a",
-      "songName": "Camellia - Flameblade",
-      "hash": "9874de1642670d2466b1aa5447ff1fbe34b84945",
-      "levelid": "custom_level_9874de1642670d2466b1aa5447ff1fbe34b84945"
-    },
-    {
-      "key": "56678",
-      "songName": "Exyl - Discord Checkpoint [LITL]",
-      "hash": "40c3eb7449ef212d6bb721e4f065fe50cb760ab7",
-      "levelid": "custom_level_40c3eb7449ef212d6bb721e4f065fe50cb760ab7"
-    },
-    {
-      "key": "56673",
-      "songName": "lapix -  YAY!! feat. PANXI",
-      "hash": "18ef1c6276c908aeb3753959a3c16b8fb7ed7f1c",
-      "levelid": "custom_level_18ef1c6276c908aeb3753959a3c16b8fb7ed7f1c"
-    },
-    {
-      "key": "56670",
-      "songName": "Richardvox - Under the Stars (Canción de Alicia) Benzo Remix",
-      "hash": "d9463a2f6a002cf99fac16f33454245ef57c55e4",
-      "levelid": "custom_level_d9463a2f6a002cf99fac16f33454245ef57c55e4"
-    },
-    {
-      "key": "56672",
-      "songName": "Make Me Feel - oskar med k",
-      "hash": "ff8493d40c569187e26e72d2f244d2a9c3d32411",
-      "levelid": "custom_level_ff8493d40c569187e26e72d2f244d2a9c3d32411"
-    },
-    {
-      "key": "5666f",
-      "songName": "Sonic Frontiers: One Way Dream",
-      "hash": "072d232a2147f52ec13ca0eaeb4db41b0aa82692",
-      "levelid": "custom_level_072d232a2147f52ec13ca0eaeb4db41b0aa82692"
-    },
-    {
-      "key": "5666e",
-      "songName": "Guilty Gear Strive: Radiant Dawn",
-      "hash": "1751530fa305a263f4b5226a9b656d69791fa278",
-      "levelid": "custom_level_1751530fa305a263f4b5226a9b656d69791fa278"
+      "key": "566d7",
+      "songName": "CAVALE! CAVALE! 🏃🏻‍♀️‍➡️ Théa",
+      "hash": "f90bf021b61b4454f0f5a751b4affa455acda5cc",
+      "levelid": "custom_level_f90bf021b61b4454f0f5a751b4affa455acda5cc"
     }
   ],
   "image": ""
