@@ -1,256 +1,190 @@
 {
-  "playlistTitle": "2026-12-20T15:18:48.237Z~2026-12-21T15:18:48.237Z",
+  "playlistTitle": "2026-12-21T15:18:48.329Z~2026-12-22T15:18:48.329Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-12-20T15:18:48.237Z and 2026-12-21T15:18:48.237Z",
+  "discripstion": "Maps published between 2026-12-21T15:18:48.329Z and 2026-12-22T15:18:48.329Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
+      "key": "5691a",
+      "songName": "Rekindled [Arknights: Endfield] - Metal Scar Radio",
+      "hash": "655369ca07c3d2ea6e9d503ce8f3ed66b49fd7b3",
+      "levelid": "custom_level_655369ca07c3d2ea6e9d503ce8f3ed66b49fd7b3"
+    },
+    {
+      "key": "5699e",
+      "songName": "Parry Gripp - Raining Tacos",
+      "hash": "b6b66c0bb75b168d2e37b8069cd3541a708b756e",
+      "levelid": "custom_level_b6b66c0bb75b168d2e37b8069cd3541a708b756e"
+    },
+    {
+      "key": "56997",
+      "songName": "sloppy ahh tiktok",
+      "hash": "f08ea5c8672d28427c87f9ac6b9743e982acc19b",
+      "levelid": "custom_level_f08ea5c8672d28427c87f9ac6b9743e982acc19b"
+    },
+    {
+      "key": "56996",
+      "songName": "Soulless 4",
+      "hash": "4fea7ffeabb0d83320bb9d7ec8992d9945b64bd3",
+      "levelid": "custom_level_4fea7ffeabb0d83320bb9d7ec8992d9945b64bd3"
+    },
+    {
+      "key": "56995",
+      "songName": "Stolen From Each Other",
+      "hash": "1778f7dfe26f14acb641caeddb39019071c6c3bf",
+      "levelid": "custom_level_1778f7dfe26f14acb641caeddb39019071c6c3bf"
+    },
+    {
+      "key": "56992",
+      "songName": "Ludicin - Eschatology",
+      "hash": "e46154162f3e23aa050091acc48227f433b912e1",
+      "levelid": "custom_level_e46154162f3e23aa050091acc48227f433b912e1"
+    },
+    {
+      "key": "56991",
+      "songName": "私らしく (機動戦艦ナデシコ ED)",
+      "hash": "61f7e9ac0aba4fa8d938dae6ae53c4499b541a0d",
+      "levelid": "custom_level_61f7e9ac0aba4fa8d938dae6ae53c4499b541a0d"
+    },
+    {
+      "key": "56990",
+      "songName": "2hollis - 3",
+      "hash": "4fc8f58222148e1ad757acb712c74bdea752d93a",
+      "levelid": "custom_level_4fc8f58222148e1ad757acb712c74bdea752d93a"
+    },
+    {
+      "key": "5698d",
+      "songName": "telephone",
+      "hash": "991866e75472ffe3f1a5fcc79a38387662495b9c",
+      "levelid": "custom_level_991866e75472ffe3f1a5fcc79a38387662495b9c"
+    },
+    {
+      "key": "5698b",
+      "songName": "Ludicin - Illusive (Day 6) ",
+      "hash": "25304eb5a4b120f347e94e195f565452f8e75d6b",
+      "levelid": "custom_level_25304eb5a4b120f347e94e195f565452f8e75d6b"
+    },
+    {
+      "key": "5698a",
+      "songName": "carbine - losing my mind [Tech]",
+      "hash": "3483c530c1225b32afaf1396e0aab9e28041fd83",
+      "levelid": "custom_level_3483c530c1225b32afaf1396e0aab9e28041fd83"
+    },
+    {
+      "key": "56989",
+      "songName": "Ddfdf",
+      "hash": "e82e0bdfa8d6bcf8ac68667f5e5e59d269bce4dc",
+      "levelid": "custom_level_e82e0bdfa8d6bcf8ac68667f5e5e59d269bce4dc"
+    },
+    {
+      "key": "56983",
+      "songName": "IT's like this weird AI and  i want to try it out naturally",
+      "hash": "b32780a8a721b193d29b5deec8bbe41a5714346c",
+      "levelid": "custom_level_b32780a8a721b193d29b5deec8bbe41a5714346c"
+    },
+    {
+      "key": "56982",
+      "songName": "1 800 PAIN - I MIGHT DIE (vivify map)",
+      "hash": "51c2639557f6f3708bd09d9b84979131c3857b61",
+      "levelid": "custom_level_51c2639557f6f3708bd09d9b84979131c3857b61"
+    },
+    {
+      "key": "56981",
+      "songName": "Stack Black - Melty Blood Type Lumina",
+      "hash": "a12f8221745ef536a0448bd567396edc3530041d",
+      "levelid": "custom_level_a12f8221745ef536a0448bd567396edc3530041d"
+    },
+    {
+      "key": "5697f",
+      "songName": "[All 5 Diffs mapset] Nat King Cole - Deck The Halls",
+      "hash": "d7836b0fd0476ccfd5f716a4f582be36cc37dca2",
+      "levelid": "custom_level_d7836b0fd0476ccfd5f716a4f582be36cc37dca2"
+    },
+    {
+      "key": "56962",
+      "songName": "It's Beginning to Look a Lot like Christmas - Michael Buble [CHROMA/Noodle]",
+      "hash": "b2c552c2728b3fd7adc3d6008c4c0241e6e5d269",
+      "levelid": "custom_level_b2c552c2728b3fd7adc3d6008c4c0241e6e5d269"
+    },
+    {
+      "key": "56784",
+      "songName": "Azari - Sell a Friend (feat. Kasane Teto) ",
+      "hash": "1976bfa41426cacfe2452946c82f35ae38a439a8",
+      "levelid": "custom_level_1976bfa41426cacfe2452946c82f35ae38a439a8"
+    },
+    {
+      "key": "56977",
+      "songName": "20 Years Of Festival Anthems From Mars Megamashup",
+      "hash": "449259c3d41d6943baa1ef38f803f8b06ddb5957",
+      "levelid": "custom_level_449259c3d41d6943baa1ef38f803f8b06ddb5957"
+    },
+    {
+      "key": "56973",
+      "songName": "Watch Your Own Monster",
+      "hash": "02e8af764c5aa3872c1c94c33d0b189777a8b9fd",
+      "levelid": "custom_level_02e8af764c5aa3872c1c94c33d0b189777a8b9fd"
+    },
+    {
+      "key": "56971",
+      "songName": "Heartless",
+      "hash": "5ab2916d27a0999d763cde958ee4fde33872ac5c",
+      "levelid": "custom_level_5ab2916d27a0999d763cde958ee4fde33872ac5c"
+    },
+    {
+      "key": "5693b",
+      "songName": "Magical Happy Show !",
+      "hash": "c3bb777a91ca5c8c1d728916731567c05b075a1b",
+      "levelid": "custom_level_c3bb777a91ca5c8c1d728916731567c05b075a1b"
+    },
+    {
+      "key": "5696d",
+      "songName": "For Me on the News - Kylo Rensy",
+      "hash": "0b3eb3583bc7281ffe0f9900adcd1271a1f2721f",
+      "levelid": "custom_level_0b3eb3583bc7281ffe0f9900adcd1271a1f2721f"
+    },
+    {
+      "key": "5696c",
+      "songName": "After Years of Lifting with My Back",
+      "hash": "e54bc9cf3968edd43e9b7ed785dd1e5791667688",
+      "levelid": "custom_level_e54bc9cf3968edd43e9b7ed785dd1e5791667688"
+    },
+    {
+      "key": "5696b",
+      "songName": "[CS New Years 2027 Countdown ❄️] bunii - sixmas",
+      "hash": "17dbdc39717ac86fa49b884197885d1d0de8a80b",
+      "levelid": "custom_level_17dbdc39717ac86fa49b884197885d1d0de8a80b"
+    },
+    {
+      "key": "56968",
+      "songName": "PICK UP THE TEMPO",
+      "hash": "2483cd6f48708d3004b6070d96a03c383aa71d01",
+      "levelid": "custom_level_2483cd6f48708d3004b6070d96a03c383aa71d01"
+    },
+    {
+      "key": "56965",
+      "songName": "The Stormchaser - Caligula's Horse",
+      "hash": "08a5b8a84234a9fed33d27563963b4a374f2ed80",
+      "levelid": "custom_level_08a5b8a84234a9fed33d27563963b4a374f2ed80"
+    },
+    {
+      "key": "56914",
+      "songName": "Monolith",
+      "hash": "ce42aa23265cb0568a1f4acfd5dc2bbf1652c705",
+      "levelid": "custom_level_ce42aa23265cb0568a1f4acfd5dc2bbf1652c705"
+    },
+    {
+      "key": "56953",
+      "songName": "08-07玩偶伙伴-管珩心",
+      "hash": "46b9c0144c66744d4c066d58137e6c446a70bea1",
+      "levelid": "custom_level_46b9c0144c66744d4c066d58137e6c446a70bea1"
+    },
+    {
       "key": "5691f",
       "songName": "安めぐみのテーマ",
-      "hash": "8e3e49746324b6861e5a2a3f2859b234781dc454",
-      "levelid": "custom_level_8e3e49746324b6861e5a2a3f2859b234781dc454"
-    },
-    {
-      "key": "5695c",
-      "songName": "connected sky",
-      "hash": "1126d47013d3311cb8475eb259c3793d04535d77",
-      "levelid": "custom_level_1126d47013d3311cb8475eb259c3793d04535d77"
-    },
-    {
-      "key": "5695b",
-      "songName": "黒煙の向こうへ",
-      "hash": "88d1fd798693f7b4060e4bb61bc17d73ec137290",
-      "levelid": "custom_level_88d1fd798693f7b4060e4bb61bc17d73ec137290"
-    },
-    {
-      "key": "5695a",
-      "songName": "舞い咲け、蝶人A！！～ゴーストリード・死霊の夜桜",
-      "hash": "6066af16d2f660a5d87fe49bed9df2988920d1c4",
-      "levelid": "custom_level_6066af16d2f660a5d87fe49bed9df2988920d1c4"
-    },
-    {
-      "key": "56959",
-      "songName": "Tutorial - Friday Night Funkin' OST",
-      "hash": "7db2c63a5ab8eb12be8b1792d0a6b39235ac0f73",
-      "levelid": "custom_level_7db2c63a5ab8eb12be8b1792d0a6b39235ac0f73"
-    },
-    {
-      "key": "558cb",
-      "songName": "Burmolda",
-      "hash": "36fbf24f55f35525f2ee6568e640b9a7aea6b1e5",
-      "levelid": "custom_level_36fbf24f55f35525f2ee6568e640b9a7aea6b1e5"
-    },
-    {
-      "key": "4e603",
-      "songName": "[V4] Twenty One Pilots - RAWFEAR",
-      "hash": "213076466af81e22620fe14fe346dd4e8cfeca31",
-      "levelid": "custom_level_213076466af81e22620fe14fe346dd4e8cfeca31"
-    },
-    {
-      "key": "56958",
-      "songName": "yoho - Ocean's Legacy",
-      "hash": "7e3df231bdfdbe3b09d409f13b6e9cf92a35aa45",
-      "levelid": "custom_level_7e3df231bdfdbe3b09d409f13b6e9cf92a35aa45"
-    },
-    {
-      "key": "56957",
-      "songName": "Kobaryo - G4M3-0V3R (m1dy Remix)",
-      "hash": "1a6ae21fa6547df67dad62824cedf736ad82e23e",
-      "levelid": "custom_level_1a6ae21fa6547df67dad62824cedf736ad82e23e"
-    },
-    {
-      "key": "56951",
-      "songName": "YOKED - Loose Legs",
-      "hash": "cd3c42d4ca8eb0d3d34230accabb1dadb33bb56c",
-      "levelid": "custom_level_cd3c42d4ca8eb0d3d34230accabb1dadb33bb56c"
-    },
-    {
-      "key": "56950",
-      "songName": "YOU GET TO BURNING (機動戦艦ナデシコ OP)",
-      "hash": "e9a51e001739571a2355a159c8323cf6c4d80827",
-      "levelid": "custom_level_e9a51e001739571a2355a159c8323cf6c4d80827"
-    },
-    {
-      "key": "5694d",
-      "songName": "Razihel - Love U",
-      "hash": "b61a6b3f75f62f90e0d05fa64d9579f64fd1e555",
-      "levelid": "custom_level_b61a6b3f75f62f90e0d05fa64d9579f64fd1e555"
-    },
-    {
-      "key": "5694b",
-      "songName": "Ick",
-      "hash": "f0fd1a51bbeffadeffdb065f1758fd67254e95a7",
-      "levelid": "custom_level_f0fd1a51bbeffadeffdb065f1758fd67254e95a7"
-    },
-    {
-      "key": "56948",
-      "songName": "Getty - SPEEDBOY",
-      "hash": "5c6e349b252b50820ae09916d504d122d1989d59",
-      "levelid": "custom_level_5c6e349b252b50820ae09916d504d122d1989d59"
-    },
-    {
-      "key": "56947",
-      "songName": "MY MOST INPORTANT THING",
-      "hash": "82ab5b75c6de0d63e3973ab1ecf4d25674023bcf",
-      "levelid": "custom_level_82ab5b75c6de0d63e3973ab1ecf4d25674023bcf"
-    },
-    {
-      "key": "56946",
-      "songName": "In Love",
-      "hash": "b98e338737cb8523bc50ac8e92f952a817019bb0",
-      "levelid": "custom_level_b98e338737cb8523bc50ac8e92f952a817019bb0"
-    },
-    {
-      "key": "56945",
-      "songName": "Thug Shaker",
-      "hash": "452f5326c0f7ca8c3eb96305d54eedb86528fc0b",
-      "levelid": "custom_level_452f5326c0f7ca8c3eb96305d54eedb86528fc0b"
-    },
-    {
-      "key": "56941",
-      "songName": "Aint Cutting Cake - XMAS edition",
-      "hash": "1a236f6239c77cbc2922948cb5bcaf360d385ed2",
-      "levelid": "custom_level_1a236f6239c77cbc2922948cb5bcaf360d385ed2"
-    },
-    {
-      "key": "5693f",
-      "songName": "GOLDEN LIGHT (VIP)",
-      "hash": "1e59f3cd47a241d49cc80104aead112949bd7bcc",
-      "levelid": "custom_level_1e59f3cd47a241d49cc80104aead112949bd7bcc"
-    },
-    {
-      "key": "5693e",
-      "songName": "Overtime",
-      "hash": "17c8f4b17f94188bf3263f70f6d3d0d8de05997d",
-      "levelid": "custom_level_17c8f4b17f94188bf3263f70f6d3d0d8de05997d"
-    },
-    {
-      "key": "5693d",
-      "songName": "WAITING FOR YOU",
-      "hash": "134b8292d8e37fb98a092515079ad3e7f149eece",
-      "levelid": "custom_level_134b8292d8e37fb98a092515079ad3e7f149eece"
-    },
-    {
-      "key": "5693a",
-      "songName": "ときめき弾ける ホワイトイブ - wibar",
-      "hash": "7e79d602ba5bf721559bd5d1aef78f9ac4e900ae",
-      "levelid": "custom_level_7e79d602ba5bf721559bd5d1aef78f9ac4e900ae"
-    },
-    {
-      "key": "56939",
-      "songName": "Let Me In",
-      "hash": "ef7f6125f3718b7e5ec1a2e02214f134f5273c74",
-      "levelid": "custom_level_ef7f6125f3718b7e5ec1a2e02214f134f5273c74"
-    },
-    {
-      "key": "56937",
-      "songName": "Knife Party + Pegboard Nerds - Harpoon",
-      "hash": "ab0e6fdda4712afa048137f5ac0213253c1be969",
-      "levelid": "custom_level_ab0e6fdda4712afa048137f5ac0213253c1be969"
-    },
-    {
-      "key": "56936",
-      "songName": "Bossfight-Carol Of The Cartels",
-      "hash": "1a1d420afca770d05d4f6fe1ba4eca997bfec124",
-      "levelid": "custom_level_1a1d420afca770d05d4f6fe1ba4eca997bfec124"
-    },
-    {
-      "key": "56935",
-      "songName": "QYURRYUS",
-      "hash": "4298153da34ec43dac613f5503976004441d0eec",
-      "levelid": "custom_level_4298153da34ec43dac613f5503976004441d0eec"
-    },
-    {
-      "key": "56932",
-      "songName": "tripleS - Baby Flower",
-      "hash": "87e054268507b8971ee903e0bd1f6a2bb4cfda05",
-      "levelid": "custom_level_87e054268507b8971ee903e0bd1f6a2bb4cfda05"
-    },
-    {
-      "key": "56931",
-      "songName": "Beat Saber but the second",
-      "hash": "716b2d6ad7f2a94b247deb4a253ec0c6c8134d05",
-      "levelid": "custom_level_716b2d6ad7f2a94b247deb4a253ec0c6c8134d05"
-    },
-    {
-      "key": "56930",
-      "songName": "EAV - Ding Dong",
-      "hash": "1ae88bdba624a86baad94f955832db430818bb39",
-      "levelid": "custom_level_1ae88bdba624a86baad94f955832db430818bb39"
-    },
-    {
-      "key": "5692e",
-      "songName": "Fairytale of New York - The Pogues (Kirsty MacColl)",
-      "hash": "3e07633c03faede016d3fe8506dd48eccb39e58b",
-      "levelid": "custom_level_3e07633c03faede016d3fe8506dd48eccb39e58b"
-    },
-    {
-      "key": "5692d",
-      "songName": "Well, I don't think the skeleton is here....",
-      "hash": "836579c3cba5c56cfafad50994672ea2f29d1077",
-      "levelid": "custom_level_836579c3cba5c56cfafad50994672ea2f29d1077"
-    },
-    {
-      "key": "5692b",
-      "songName": "smooth criminal",
-      "hash": "2fc4ca338d11a90a9899c1a47f8b9482f329f53c",
-      "levelid": "custom_level_2fc4ca338d11a90a9899c1a47f8b9482f329f53c"
-    },
-    {
-      "key": "5692a",
-      "songName": "Montagem Galacto Locona - WXRTNAX",
-      "hash": "17251982ce96093d32c54b87bd097d74c0bae708",
-      "levelid": "custom_level_17251982ce96093d32c54b87bd097d74c0bae708"
-    },
-    {
-      "key": "56929",
-      "songName": "Lidelle x Sobrem x Sennzai - self-dissociation",
-      "hash": "091a401dd511feced2f586a0b9c4d5566fd32c58",
-      "levelid": "custom_level_091a401dd511feced2f586a0b9c4d5566fd32c58"
-    },
-    {
-      "key": "56927",
-      "songName": "Lost Red Island",
-      "hash": "bbc00de28775b27dd86418c2881bd02319b58d7a",
-      "levelid": "custom_level_bbc00de28775b27dd86418c2881bd02319b58d7a"
-    },
-    {
-      "key": "56926",
-      "songName": "Pegboard Nerds - Resonate ",
-      "hash": "ee1f2b97d3cb819f02bbd858c438e9c1bb2bebca",
-      "levelid": "custom_level_ee1f2b97d3cb819f02bbd858c438e9c1bb2bebca"
-    },
-    {
-      "key": "56925",
-      "songName": "Tau",
-      "hash": "5e809f1e8fe0e25a171ac2945bc4f0903956d24f",
-      "levelid": "custom_level_5e809f1e8fe0e25a171ac2945bc4f0903956d24f"
-    },
-    {
-      "key": "56920",
-      "songName": "she told me abuse is not okay",
-      "hash": "8edfa6eb1247f55f824a942145ec2d8b32f7d166",
-      "levelid": "custom_level_8edfa6eb1247f55f824a942145ec2d8b32f7d166"
-    },
-    {
-      "key": "5691e",
-      "songName": "The HU - Wolf Totem",
-      "hash": "9a7109eec0c1e850dc4dff20110c7d110b99dcd4",
-      "levelid": "custom_level_9a7109eec0c1e850dc4dff20110c7d110b99dcd4"
-    },
-    {
-      "key": "5691c",
-      "songName": "エストポリス伝記2 -安らぎ-( Lufia2  yasuragi )",
-      "hash": "09dc2dc86dc13e8d7a19233023bb285e8530d417",
-      "levelid": "custom_level_09dc2dc86dc13e8d7a19233023bb285e8530d417"
-    },
-    {
-      "key": "56907",
-      "songName": "[CS New Years 2027 Countdown ❄️] Speedcore Master - Last Christmas (Hardcore Version)",
-      "hash": "a1efafd81def84159818a8b01683bcd5b60e9fd6",
-      "levelid": "custom_level_a1efafd81def84159818a8b01683bcd5b60e9fd6"
+      "hash": "3dec6a36cc59f1a62b099ea1768f0cdf3e9154f8",
+      "levelid": "custom_level_3dec6a36cc59f1a62b099ea1768f0cdf3e9154f8"
     }
   ],
   "image": ""
