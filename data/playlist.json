@@ -1,316 +1,274 @@
 {
-  "playlistTitle": "2026-12-22T15:18:49.022Z~2026-12-23T15:18:49.022Z",
+  "playlistTitle": "2026-12-23T15:18:48.391Z~2026-12-24T15:18:48.391Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-12-22T15:18:49.022Z and 2026-12-23T15:18:49.022Z",
+  "discripstion": "Maps published between 2026-12-23T15:18:48.391Z and 2026-12-24T15:18:48.391Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
-      "key": "569af",
-      "songName": "恋人がサンタクロース",
-      "hash": "ee252fed006f48b9797b97fbc1c7bb82f01e635d",
-      "levelid": "custom_level_ee252fed006f48b9797b97fbc1c7bb82f01e635d"
+      "key": "56a01",
+      "songName": "LAST IMPRESSION",
+      "hash": "24a98db2677a77b565543840eb388ea3b9090abb",
+      "levelid": "custom_level_24a98db2677a77b565543840eb388ea3b9090abb"
     },
     {
-      "key": "56a0d",
-      "songName": "Um mapa totalmente normal - Bits",
-      "hash": "a09f6e77fc6794a698936539737af92cda4f93aa",
-      "levelid": "custom_level_a09f6e77fc6794a698936539737af92cda4f93aa"
+      "key": "56a63",
+      "songName": "HOPLON - HE WEPT (feat. SHUV) [Chroma]",
+      "hash": "69f86ed7a5b10216bddd326ea6355b808c6b1aad",
+      "levelid": "custom_level_69f86ed7a5b10216bddd326ea6355b808c6b1aad"
     },
     {
-      "key": "56a09",
-      "songName": "Reality Check Through The Vibrator V2",
-      "hash": "24b1263f04b4cbe217af1420526ff6517e075fd5",
-      "levelid": "custom_level_24b1263f04b4cbe217af1420526ff6517e075fd5"
+      "key": "56a6e",
+      "songName": "Santa Claus is Coming to Town (Akina Cover)",
+      "hash": "453df4a364fd22d62023c0d91830b996713f2ef7",
+      "levelid": "custom_level_453df4a364fd22d62023c0d91830b996713f2ef7"
     },
     {
-      "key": "56a08",
-      "songName": "False Calm 2",
-      "hash": "2c0b3598ee2694e15640f1848ecb73cf168e203c",
-      "levelid": "custom_level_2c0b3598ee2694e15640f1848ecb73cf168e203c"
+      "key": "563b9",
+      "songName": "μ's - Snow Halation",
+      "hash": "595b2d6215b8fcd27d1e16d84f168e3baf67755a",
+      "levelid": "custom_level_595b2d6215b8fcd27d1e16d84f168e3baf67755a"
     },
     {
-      "key": "56a07",
-      "songName": "恒星間観光航空会社",
-      "hash": "3cf7ec48479bdbdd0bd132c7161a9f828bb9e5d5",
-      "levelid": "custom_level_3cf7ec48479bdbdd0bd132c7161a9f828bb9e5d5"
+      "key": "56a6c",
+      "songName": "Can Can",
+      "hash": "49ab729efb5c075389d6602c4ebde779d80b2e23",
+      "levelid": "custom_level_49ab729efb5c075389d6602c4ebde779d80b2e23"
     },
     {
-      "key": "56a02",
-      "songName": "トライアングラー (マクロスFRONTIER OP)",
-      "hash": "32de775a5a19176df6c363539c7361f545e8c368",
-      "levelid": "custom_level_32de775a5a19176df6c363539c7361f545e8c368"
+      "key": "56a67",
+      "songName": "Becky Hill - l0st the pl0t",
+      "hash": "35392910c0fdf81066059aa46a30028e99fba37d",
+      "levelid": "custom_level_35392910c0fdf81066059aa46a30028e99fba37d"
     },
     {
-      "key": "56829",
-      "songName": "MXRCVRY - AYUDA",
-      "hash": "003c33d88dc7539a36a7e26464a18585b7579f5a",
-      "levelid": "custom_level_003c33d88dc7539a36a7e26464a18585b7579f5a"
+      "key": "56a60",
+      "songName": "YOKED - Loose Legs",
+      "hash": "2daea5112ea8e13ac2eac60b6c809ec92e349465",
+      "levelid": "custom_level_2daea5112ea8e13ac2eac60b6c809ec92e349465"
     },
     {
-      "key": "569fe",
-      "songName": "Various Artists - Flyswatter Level 1 (Mario Paint) (From \"Mario Kart World\")",
-      "hash": "1ff40faa9057ad2be96eb201e4edb0a93892c5ce",
-      "levelid": "custom_level_1ff40faa9057ad2be96eb201e4edb0a93892c5ce"
+      "key": "56a61",
+      "songName": "Olson",
+      "hash": "1e60e436f7e81327eddfb7f66864779478847c3a",
+      "levelid": "custom_level_1e60e436f7e81327eddfb7f66864779478847c3a"
     },
     {
-      "key": "569fd",
-      "songName": "Stray Kids - Christmas EveL",
-      "hash": "bda9db03d354be4f31f4e1a8e8bf2c700d0e9242",
-      "levelid": "custom_level_bda9db03d354be4f31f4e1a8e8bf2c700d0e9242"
+      "key": "56a18",
+      "songName": "Marasy - SnowMix♪ (feat. 初音ミク)",
+      "hash": "70353f82480fab811e0ff268b0901bc0c711cdd5",
+      "levelid": "custom_level_70353f82480fab811e0ff268b0901bc0c711cdd5"
     },
     {
-      "key": "569fc",
-      "songName": "connected sky",
-      "hash": "6cbb6d6287dd2b209cfd11166bbd4dc0490244b8",
-      "levelid": "custom_level_6cbb6d6287dd2b209cfd11166bbd4dc0490244b8"
+      "key": "56a5d",
+      "songName": "Da Tweekaz & The Straikerz - Dancefloor Therapy",
+      "hash": "14c71483c34f1611aeba109918bb7138b8ca0297",
+      "levelid": "custom_level_14c71483c34f1611aeba109918bb7138b8ca0297"
     },
     {
-      "key": "569fb",
-      "songName": "Journey - Don't Stop Believin'",
-      "hash": "66c0221711cccdd4b059ad9332033fbf3296ae54",
-      "levelid": "custom_level_66c0221711cccdd4b059ad9332033fbf3296ae54"
+      "key": "56a57",
+      "songName": "we promised",
+      "hash": "60ea661eeed0055a0b6e3a6a0c884ba5b485280a",
+      "levelid": "custom_level_60ea661eeed0055a0b6e3a6a0c884ba5b485280a"
     },
     {
-      "key": "569fa",
-      "songName": "Kobaryo - Galaxy Friends",
-      "hash": "768d8cb698a1b04924a9f26a008a5330f4696eb3",
-      "levelid": "custom_level_768d8cb698a1b04924a9f26a008a5330f4696eb3"
+      "key": "56a56",
+      "songName": "星間飛行 (マクロスFRONTIER OP2)",
+      "hash": "289febc6164ff2b3aa671b01ad41d9cd8f6dd486",
+      "levelid": "custom_level_289febc6164ff2b3aa671b01ad41d9cd8f6dd486"
     },
     {
-      "key": "569f7",
-      "songName": "Breakcore",
-      "hash": "9905cefd9cd8ae81b558343ccbbee6ab9765edc4",
-      "levelid": "custom_level_9905cefd9cd8ae81b558343ccbbee6ab9765edc4"
+      "key": "56a54",
+      "songName": "Sara Bareilles - Love Song",
+      "hash": "7b54cbbc2d7d3340968dde9ae8fd12103751ff7c",
+      "levelid": "custom_level_7b54cbbc2d7d3340968dde9ae8fd12103751ff7c"
     },
     {
-      "key": "569f5",
-      "songName": "Mou Li Kai",
-      "hash": "9d1383e45df2106d25885b22313d8cefb7c7344e",
-      "levelid": "custom_level_9d1383e45df2106d25885b22313d8cefb7c7344e"
+      "key": "56a51",
+      "songName": "Rihanna - Shut Up and Drive",
+      "hash": "bfe4a0aa24b4ee1c8dff4077bece1771dee20852",
+      "levelid": "custom_level_bfe4a0aa24b4ee1c8dff4077bece1771dee20852"
     },
     {
-      "key": "569f3",
-      "songName": "I Love Cheese",
-      "hash": "31cf9a0825865d1f8a9731c94023e86d537d65bc",
-      "levelid": "custom_level_31cf9a0825865d1f8a9731c94023e86d537d65bc"
+      "key": "56a52",
+      "songName": "Sheryl Crow - Real Gone",
+      "hash": "af1807a134f32a49323549cfe24f6e48e584778e",
+      "levelid": "custom_level_af1807a134f32a49323549cfe24f6e48e584778e"
     },
     {
-      "key": "569e9",
-      "songName": "UwU",
-      "hash": "375bec7b649abe78541b6a7f059590ddbd5fc90f",
-      "levelid": "custom_level_375bec7b649abe78541b6a7f059590ddbd5fc90f"
+      "key": "56a53",
+      "songName": "Colbie Caillat - Fallin' For You",
+      "hash": "52229945f8b5b5aebee0ecb634e25bec1e0e2a4c",
+      "levelid": "custom_level_52229945f8b5b5aebee0ecb634e25bec1e0e2a4c"
     },
     {
-      "key": "569e1",
-      "songName": "overture",
-      "hash": "3837224258eb49b17fb1694882a90755c2dec335",
-      "levelid": "custom_level_3837224258eb49b17fb1694882a90755c2dec335"
+      "key": "56a12",
+      "songName": "08-12P我恨明月不照我交响乐版",
+      "hash": "bc61cf68620f26728c9fa50c3bc4cb2ece84c4bf",
+      "levelid": "custom_level_bc61cf68620f26728c9fa50c3bc4cb2ece84c4bf"
     },
     {
-      "key": "569df",
-      "songName": "Pentatonix - Sleigh Ride",
-      "hash": "2bb5bde9fe9467f77245af83b6ca10c6530bee8e",
-      "levelid": "custom_level_2bb5bde9fe9467f77245af83b6ca10c6530bee8e"
+      "key": "56a4e",
+      "songName": "Don't Speak To Me - Mickey Valen & DEIIN",
+      "hash": "23cc1d8b8358d2ecc6c6e217e6a9bf7237736186",
+      "levelid": "custom_level_23cc1d8b8358d2ecc6c6e217e6a9bf7237736186"
     },
     {
-      "key": "569de",
-      "songName": "[CS New Years 2027 Countdown❄️] DJ Myosuke & Gram - Jingle Death",
-      "hash": "b8d1f3a3d20e2959552ec4f1128e72a58e35d325",
-      "levelid": "custom_level_b8d1f3a3d20e2959552ec4f1128e72a58e35d325"
+      "key": "56a4b",
+      "songName": "K-N-P (けーえぬP) - Snowy Swingy (feat. Hatsune Miku)",
+      "hash": "3e6dcdff3d18ede8c87dd5069727d016784dbe98",
+      "levelid": "custom_level_3e6dcdff3d18ede8c87dd5069727d016784dbe98"
     },
     {
-      "key": "569dd",
-      "songName": "American Idiot Deck the Halls by There I Ruined It",
-      "hash": "51b6ffa5436d6b0434c3b0ef1d1b89fc887b8a39",
-      "levelid": "custom_level_51b6ffa5436d6b0434c3b0ef1d1b89fc887b8a39"
+      "key": "56a15",
+      "songName": "[平安夜特辑]takehirotei-SEISHUN://NO_HACKING(Cut ver.)",
+      "hash": "b896d4320d1b913c159e9cf0818c80e9c25e85e0",
+      "levelid": "custom_level_b896d4320d1b913c159e9cf0818c80e9c25e85e0"
     },
     {
-      "key": "569d7",
-      "songName": "GENESI & Laherte - Pressure",
-      "hash": "e2b24c6e9e762cea176533f7cbdc14977496db96",
-      "levelid": "custom_level_e2b24c6e9e762cea176533f7cbdc14977496db96"
+      "key": "56a44",
+      "songName": "[VNJS] ZERA - BlackY, Yooh",
+      "hash": "10280a2e146bea46b178e3d2ec9fec68558fa373",
+      "levelid": "custom_level_10280a2e146bea46b178e3d2ec9fec68558fa373"
     },
     {
-      "key": "569d5",
-      "songName": "Team Grimoire - G1ll35 d3 R415 (Fish Nation Secret Santa 2026)",
-      "hash": "c4644f03700339c7888d6b791d534af07123afa2",
-      "levelid": "custom_level_c4644f03700339c7888d6b791d534af07123afa2"
+      "key": "56a42",
+      "songName": "Idina Menzel, Disney - Let It Go [Chroma + Noodle]",
+      "hash": "38835b3259e9c34492bb5e5e025efb90e2ae04ca",
+      "levelid": "custom_level_38835b3259e9c34492bb5e5e025efb90e2ae04ca"
     },
     {
-      "key": "569d2",
-      "songName": "Wankelmut & Jack Wins - Drama",
-      "hash": "50bec7d586b48135b450b0270a258cb3bfcdd921",
-      "levelid": "custom_level_50bec7d586b48135b450b0270a258cb3bfcdd921"
+      "key": "56a40",
+      "songName": "Muhahaha (Loose Legs edition)",
+      "hash": "dc57342611e95eb418d45449832a5d2d1708be18",
+      "levelid": "custom_level_dc57342611e95eb418d45449832a5d2d1708be18"
     },
     {
-      "key": "569cc",
-      "songName": "[V4] Ark Patrol - Your Eyes (And Other Safe Havens)",
-      "hash": "d4170252ac2513599bb64e635305a84270c84712",
-      "levelid": "custom_level_d4170252ac2513599bb64e635305a84270c84712"
+      "key": "56a3b",
+      "songName": "2008",
+      "hash": "c20280718f161b5839c273f61c926be325ff4802",
+      "levelid": "custom_level_c20280718f161b5839c273f61c926be325ff4802"
     },
     {
-      "key": "569cb",
-      "songName": "Tove Lo - Blood In Your Eyes",
-      "hash": "c96559e226e7570121a97b526b7c579771d94c26",
-      "levelid": "custom_level_c96559e226e7570121a97b526b7c579771d94c26"
+      "key": "569e6",
+      "songName": "Pat & Sean - The Distance (Cake) + 'Twas the Night Before Christmas",
+      "hash": "59d1682ee4f642abcd280b0cfb8dfc093180012a",
+      "levelid": "custom_level_59d1682ee4f642abcd280b0cfb8dfc093180012a"
     },
     {
-      "key": "569ca",
-      "songName": "ND Lee - Y (CE Style) (Fish Nation Secret Santa 2026)",
-      "hash": "183d5a895c978b3e39c3c4c98d8b3c07a82e182e",
-      "levelid": "custom_level_183d5a895c978b3e39c3c4c98d8b3c07a82e182e"
+      "key": "56a3a",
+      "songName": "[CS New Years 2027 Countdown ❄️]  Zoidy_ - Christmas Eve",
+      "hash": "70d2ddad6cba0980cea6f0570aa62cb06ca62e31",
+      "levelid": "custom_level_70d2ddad6cba0980cea6f0570aa62cb06ca62e31"
     },
     {
-      "key": "569c9",
-      "songName": "black midi - Welcome to Hell (Fish Nation Secret Santa 2026)",
-      "hash": "408f68e066e5041c52f260ef0a26a8ea272aba23",
-      "levelid": "custom_level_408f68e066e5041c52f260ef0a26a8ea272aba23"
+      "key": "56a38",
+      "songName": "i think i'm addicted - oskar med k",
+      "hash": "8e849d4e97d4bf1a8afc5bbb8c839bbf77328b1f",
+      "levelid": "custom_level_8e849d4e97d4bf1a8afc5bbb8c839bbf77328b1f"
     },
     {
-      "key": "569c8",
-      "songName": "piri & tommy - updown (Fish Nation Secret Santa 2026)",
-      "hash": "3c79b2919dd5a03ee26dbca45bdc8bf2127fe7f4",
-      "levelid": "custom_level_3c79b2919dd5a03ee26dbca45bdc8bf2127fe7f4"
+      "key": "56a36",
+      "songName": " Treb - D!E",
+      "hash": "7952d7a398a75a4d7d1284d69b7509565715d8d2",
+      "levelid": "custom_level_7952d7a398a75a4d7d1284d69b7509565715d8d2"
     },
     {
-      "key": "569c7",
-      "songName": "CHURCH OF LEL - sign me the FUCK up (Fish Nation Secret Santa 2026)",
-      "hash": "f3312a15881016e4354e6a1f23cdfb90d8b07d0b",
-      "levelid": "custom_level_f3312a15881016e4354e6a1f23cdfb90d8b07d0b"
+      "key": "56a34",
+      "songName": "[VNJS] Imperial Circus Dead Decadence - Yuuaku no Inori - Anima immortalis est",
+      "hash": "a701a0bb2bcdd9bef64e601bd0df3ed589bfd259",
+      "levelid": "custom_level_a701a0bb2bcdd9bef64e601bd0df3ed589bfd259"
     },
     {
-      "key": "569c6",
-      "songName": "batta - chase (Fish Nation Secret Santa 2026)",
-      "hash": "72f385086ebd38ad879cb3b8977bc4d0885dc8d7",
-      "levelid": "custom_level_72f385086ebd38ad879cb3b8977bc4d0885dc8d7"
+      "key": "56a32",
+      "songName": "Stolen From Each Other",
+      "hash": "a98560e8dd48476a94638c64046088b33e5f997b",
+      "levelid": "custom_level_a98560e8dd48476a94638c64046088b33e5f997b"
     },
     {
-      "key": "569c5",
-      "songName": "IOSYS - Makudo wa Taihen na Mono o Tsukutte Ikimashita (Fish Nation Secret Santa 2026)",
-      "hash": "51ffa481cb7bfee9f14331767bcfc0606a81d322",
-      "levelid": "custom_level_51ffa481cb7bfee9f14331767bcfc0606a81d322"
+      "key": "56a30",
+      "songName": "Digital Black",
+      "hash": "ce2a9b10d247c3687c8f4c7278112feb2e7b5d61",
+      "levelid": "custom_level_ce2a9b10d247c3687c8f4c7278112feb2e7b5d61"
     },
     {
-      "key": "569b7",
-      "songName": "Kardashev - Seed of the Night (Fish Nation Secret Santa 2026)",
-      "hash": "7c38856266751a6b5b59f2d5e8d1eab1e5a11b3d",
-      "levelid": "custom_level_7c38856266751a6b5b59f2d5e8d1eab1e5a11b3d"
+      "key": "56a2f",
+      "songName": "Tiny Island",
+      "hash": "8a79eb24d924f29077fc61c6b9c8e829bcd508ff",
+      "levelid": "custom_level_8a79eb24d924f29077fc61c6b9c8e829bcd508ff"
     },
     {
-      "key": "569b6",
-      "songName": "Iwami Takashi - ONE-MAN CIRCUS (Fish Nation Secret Santa 2026)",
-      "hash": "2927b3df66edbb77c8c100869633d18d28997599",
-      "levelid": "custom_level_2927b3df66edbb77c8c100869633d18d28997599"
+      "key": "56a2e",
+      "songName": "envy (slowed)",
+      "hash": "62991ceb0b80965ffdf14ac2c4caabfe8094ec71",
+      "levelid": "custom_level_62991ceb0b80965ffdf14ac2c4caabfe8094ec71"
     },
     {
-      "key": "569b4",
-      "songName": "C-Show - Make Some Noise for Mr.C (Fish Nation Secret Santa 2026)",
-      "hash": "b69fa16b56959a1847ac04a5dcbf2b6e7b504242",
-      "levelid": "custom_level_b69fa16b56959a1847ac04a5dcbf2b6e7b504242"
+      "key": "56a2c",
+      "songName": "AI♡SCREAM! - AiScReam",
+      "hash": "a8ba49235f8a54e41201f12fd1cc772729242c52",
+      "levelid": "custom_level_a8ba49235f8a54e41201f12fd1cc772729242c52"
     },
     {
-      "key": "569b2",
-      "songName": "Kikuo - Kara Kara Kara no Kara (feat. Hatsune Miku) (Fish Nation Secret Santa 2026)",
-      "hash": "13b0dec0e391b9596fe4f51992cd1af69a3cca8c",
-      "levelid": "custom_level_13b0dec0e391b9596fe4f51992cd1af69a3cca8c"
+      "key": "56a2b",
+      "songName": "fripSide - a little christmas time",
+      "hash": "83843306d3b97421b1ca2230d209433f7da0a635",
+      "levelid": "custom_level_83843306d3b97421b1ca2230d209433f7da0a635"
     },
     {
-      "key": "569b1",
-      "songName": "BLACKPINK - JUMP (Fish Nation Secret Santa 2026)",
-      "hash": "4503c2f5c805627a90ebea21149f5e40f46c6b39",
-      "levelid": "custom_level_4503c2f5c805627a90ebea21149f5e40f46c6b39"
+      "key": "56a2a",
+      "songName": "NINAO",
+      "hash": "5d3185cdee2073cc62bdb7e881168bc752fc628c",
+      "levelid": "custom_level_5d3185cdee2073cc62bdb7e881168bc752fc628c"
     },
     {
-      "key": "569b0",
-      "songName": "Æther Realm - Guardian (Fish Nation Secret Santa 2026)",
-      "hash": "bf39b22fb4f2c870f325057a1a537b9158a1a1ea",
-      "levelid": "custom_level_bf39b22fb4f2c870f325057a1a537b9158a1a1ea"
+      "key": "56a29",
+      "songName": "One Million Beers Please",
+      "hash": "646b0bba7a68dd5e76d77455c8be176631c3caa3",
+      "levelid": "custom_level_646b0bba7a68dd5e76d77455c8be176631c3caa3"
     },
     {
-      "key": "569ad",
-      "songName": "Uki Mizusaki - BLACK DREAM DAY (Fish Nation Secret Santa 2026)",
-      "hash": "1aa1558e69d929d1684545316b9a3e83463f213b",
-      "levelid": "custom_level_1aa1558e69d929d1684545316b9a3e83463f213b"
+      "key": "56a27",
+      "songName": "Dragula",
+      "hash": "e0c65d6c621d72bb23cadf8ad3c71a720b202f0f",
+      "levelid": "custom_level_e0c65d6c621d72bb23cadf8ad3c71a720b202f0f"
     },
     {
-      "key": "569c4",
-      "songName": "Ford Chime Sound",
-      "hash": "5b779b7860f242e56bf4dfef0d54523a1045210e",
-      "levelid": "custom_level_5b779b7860f242e56bf4dfef0d54523a1045210e"
+      "key": "56a26",
+      "songName": "mentale crisis (time to rock)",
+      "hash": "ffc521acedbb22db7aa451d1e1615bbc19112c75",
+      "levelid": "custom_level_ffc521acedbb22db7aa451d1e1615bbc19112c75"
     },
     {
-      "key": "569c3",
-      "songName": "Merry Christmas Everyone",
-      "hash": "49bbf84a10562437558130ef044c4b4972b53bb4",
-      "levelid": "custom_level_49bbf84a10562437558130ef044c4b4972b53bb4"
+      "key": "56a25",
+      "songName": "try this sound",
+      "hash": "30d1e1126ec8f1bef579ba7936a4dbe4363dc8eb",
+      "levelid": "custom_level_30d1e1126ec8f1bef579ba7936a4dbe4363dc8eb"
     },
     {
-      "key": "569c1",
-      "songName": "i cant handle change",
-      "hash": "0ed8cbd09a3f724de35f0fb5c2baaf48319c55e6",
-      "levelid": "custom_level_0ed8cbd09a3f724de35f0fb5c2baaf48319c55e6"
+      "key": "56a24",
+      "songName": "Did bro made the comeback?",
+      "hash": "fddd6dd4310a9899a5597737a79c783584e7d09b",
+      "levelid": "custom_level_fddd6dd4310a9899a5597737a79c783584e7d09b"
     },
     {
-      "key": "569c0",
-      "songName": "why am i like this",
-      "hash": "f85562d0a6e01fc66da5bf246e19154c45917f9f",
-      "levelid": "custom_level_f85562d0a6e01fc66da5bf246e19154c45917f9f"
+      "key": "56a1f",
+      "songName": "EXACTLY WHAT YOU RUN FROM YOU END UP CHASING (idk jump test ig)",
+      "hash": "b2f1cdd7f7bb11501f9c577c642db78c3a915690",
+      "levelid": "custom_level_b2f1cdd7f7bb11501f9c577c642db78c3a915690"
     },
     {
-      "key": "569bc",
-      "songName": "Dogland (English Cover) - Will Stenson",
-      "hash": "4fcae68ebe2c5be652e4dc48a7369e8f48f83f08",
-      "levelid": "custom_level_4fcae68ebe2c5be652e4dc48a7369e8f48f83f08"
+      "key": "56a17",
+      "songName": "SIREN-PARTY",
+      "hash": "380be918d413d175b5be4888be09bc02d09c7c13",
+      "levelid": "custom_level_380be918d413d175b5be4888be09bc02d09c7c13"
     },
     {
-      "key": "569b9",
-      "songName": "メカインムチャーハン師匠VSダークメカインムチャーハン師匠",
-      "hash": "71ffe1b91cb87dd62ef18692fd663bfac43445c1",
-      "levelid": "custom_level_71ffe1b91cb87dd62ef18692fd663bfac43445c1"
-    },
-    {
-      "key": "569ab",
-      "songName": "Oj",
-      "hash": "4bf43f6e151fa95a426c260dda42cf457fec93f2",
-      "levelid": "custom_level_4bf43f6e151fa95a426c260dda42cf457fec93f2"
-    },
-    {
-      "key": "569a8",
-      "songName": "Lia - Bravely You [Nightcore & Cut] (Charlotte's Theme)",
-      "hash": "ca249a0c62272cf70c4c318efc5057af57a64cca",
-      "levelid": "custom_level_ca249a0c62272cf70c4c318efc5057af57a64cca"
-    },
-    {
-      "key": "569a6",
-      "songName": "BLOODLUST [EVOLVED]",
-      "hash": "085d7ac41289e963af86a2df5e9b50a2d8beda87",
-      "levelid": "custom_level_085d7ac41289e963af86a2df5e9b50a2d8beda87"
-    },
-    {
-      "key": "5694c",
-      "songName": "Terry Cole - Oermergeesh Birthday Rap",
-      "hash": "a72c9375776e6d2fc536dc9175b7301b846175b1",
-      "levelid": "custom_level_a72c9375776e6d2fc536dc9175b7301b846175b1"
-    },
-    {
-      "key": "569a4",
-      "songName": "08-08提瓦特民谣-星空版",
-      "hash": "43491126d090afcfbb3fcebb06585c5698ca6e3a",
-      "levelid": "custom_level_43491126d090afcfbb3fcebb06585c5698ca6e3a"
-    },
-    {
-      "key": "569a3",
-      "songName": "Neva Vira -  Ghost Inside My Head (Live Version)",
-      "hash": "2d1becb59168ea1b900fb2a2a9fc35a6b9c9a0e7",
-      "levelid": "custom_level_2d1becb59168ea1b900fb2a2a9fc35a6b9c9a0e7"
-    },
-    {
-      "key": "569a2",
-      "songName": "A Perfect Circle -  Hourglass",
-      "hash": "b9012da146963b2670e4ac53117c0ce17504bc4b",
-      "levelid": "custom_level_b9012da146963b2670e4ac53117c0ce17504bc4b"
+      "key": "56a11",
+      "songName": "08-09暮色回响-兰音Reine",
+      "hash": "a9e5b94b7a62b0b9f18e2477fbc8a112fe89842a",
+      "levelid": "custom_level_a9e5b94b7a62b0b9f18e2477fbc8a112fe89842a"
     }
   ],
   "image": ""
