@@ -1,274 +1,274 @@
 {
-  "playlistTitle": "2026-12-23T15:18:48.391Z~2026-12-24T15:18:48.391Z",
+  "playlistTitle": "2026-12-24T15:18:47.920Z~2026-12-25T15:18:47.920Z",
   "playlistAuthor": "latestBeatSaverPlaylist",
-  "discripstion": "Maps published between 2026-12-23T15:18:48.391Z and 2026-12-24T15:18:48.391Z",
+  "discripstion": "Maps published between 2026-12-24T15:18:47.920Z and 2026-12-25T15:18:47.920Z",
   "customData": {
     "syncURL": "https://github.com/SatoDoge/latestBeatSaverPlaylist/releases/latest/download/BeatSaver_Maps_Yesterday.json"
   },
   "songs": [
     {
-      "key": "56a01",
-      "songName": "LAST IMPRESSION",
-      "hash": "24a98db2677a77b565543840eb388ea3b9090abb",
-      "levelid": "custom_level_24a98db2677a77b565543840eb388ea3b9090abb"
+      "key": "56acf",
+      "songName": "test",
+      "hash": "a1e4a123f52a53b24159f77b32b18e3c1569e1d7",
+      "levelid": "custom_level_a1e4a123f52a53b24159f77b32b18e3c1569e1d7"
     },
     {
-      "key": "56a63",
-      "songName": "HOPLON - HE WEPT (feat. SHUV) [Chroma]",
-      "hash": "69f86ed7a5b10216bddd326ea6355b808c6b1aad",
-      "levelid": "custom_level_69f86ed7a5b10216bddd326ea6355b808c6b1aad"
+      "key": "56ace",
+      "songName": "Ado - Odo (Bon-Odo Remix)",
+      "hash": "51c19476c49cd33c89833553a2b1dc92e47bc85a",
+      "levelid": "custom_level_51c19476c49cd33c89833553a2b1dc92e47bc85a"
     },
     {
-      "key": "56a6e",
-      "songName": "Santa Claus is Coming to Town (Akina Cover)",
-      "hash": "453df4a364fd22d62023c0d91830b996713f2ef7",
-      "levelid": "custom_level_453df4a364fd22d62023c0d91830b996713f2ef7"
+      "key": "56a39",
+      "songName": "Leviation [Arknights] - BLACK 0, SKa2or",
+      "hash": "8e4e702cb7e7e06eb0aec605fb9694ebf51dee1f",
+      "levelid": "custom_level_8e4e702cb7e7e06eb0aec605fb9694ebf51dee1f"
     },
     {
-      "key": "563b9",
-      "songName": "μ's - Snow Halation",
-      "hash": "595b2d6215b8fcd27d1e16d84f168e3baf67755a",
-      "levelid": "custom_level_595b2d6215b8fcd27d1e16d84f168e3baf67755a"
+      "key": "56acd",
+      "songName": "Kill 'Em All - Massive New Krew",
+      "hash": "dfe320f7e1ac81482a9c56b6bf27107f6fc4f59c",
+      "levelid": "custom_level_dfe320f7e1ac81482a9c56b6bf27107f6fc4f59c"
     },
     {
-      "key": "56a6c",
+      "key": "56ac4",
+      "songName": "Bleed The Future (Cut Ver.)",
+      "hash": "c84d0c0a5f6d80962ae14c169e9bc15599a84bbe",
+      "levelid": "custom_level_c84d0c0a5f6d80962ae14c169e9bc15599a84bbe"
+    },
+    {
+      "key": "56abd",
+      "songName": "Better Than You",
+      "hash": "07d6ca955f72dc77b1827cb3ac496893ceeb57b9",
+      "levelid": "custom_level_07d6ca955f72dc77b1827cb3ac496893ceeb57b9"
+    },
+    {
+      "key": "56abc",
+      "songName": "[VNJS] Gardens - Twin Bloom",
+      "hash": "4dee8a687769227e367bf3dd801e6e96604a4b20",
+      "levelid": "custom_level_4dee8a687769227e367bf3dd801e6e96604a4b20"
+    },
+    {
+      "key": "56aba",
+      "songName": "Meteoric Impact",
+      "hash": "382f55087c03b44761f02188573284839fd221e3",
+      "levelid": "custom_level_382f55087c03b44761f02188573284839fd221e3"
+    },
+    {
+      "key": "56649",
+      "songName": "[V4] Pascal Michael Stiefel - Killing Two Birds (A Hat in Time OST)",
+      "hash": "7769d54f5007f84c2a9ef2d08f3dc3b772b266d0",
+      "levelid": "custom_level_7769d54f5007f84c2a9ef2d08f3dc3b772b266d0"
+    },
+    {
+      "key": "56ab9",
+      "songName": "SIXQUEET - Mirage",
+      "hash": "b823261a9b6d11b3b90806627fec8a6259083d76",
+      "levelid": "custom_level_b823261a9b6d11b3b90806627fec8a6259083d76"
+    },
+    {
+      "key": "56ab8",
+      "songName": "Unbreakable Sphere ED theme(GODDESS OF VICTORY NIKKE)",
+      "hash": "3b783b408de0c5051060f8bb4e8d21a88294f132",
+      "levelid": "custom_level_3b783b408de0c5051060f8bb4e8d21a88294f132"
+    },
+    {
+      "key": "56ab7",
+      "songName": "I Hate The Internet",
+      "hash": "02cb7fda39afeda9acb6b80096f297f714d9dc2c",
+      "levelid": "custom_level_02cb7fda39afeda9acb6b80096f297f714d9dc2c"
+    },
+    {
+      "key": "56ab6",
+      "songName": "ライオン (マクロスFRONTIER OP3)",
+      "hash": "3b503f753214454a0aa1c4273603fedadb31d6c8",
+      "levelid": "custom_level_3b503f753214454a0aa1c4273603fedadb31d6c8"
+    },
+    {
+      "key": "56ab4",
+      "songName": "Brain Rot - Tokyo Mankana(feat. Kasane Teto)",
+      "hash": "58f035a9e83cebec6659793feca13a89b4948bb3",
+      "levelid": "custom_level_58f035a9e83cebec6659793feca13a89b4948bb3"
+    },
+    {
+      "key": "56ab2",
+      "songName": "Thomas Bergersen - One Last Day",
+      "hash": "a407a4979592a218502f1edd7b4a60f2eb2dcc84",
+      "levelid": "custom_level_a407a4979592a218502f1edd7b4a60f2eb2dcc84"
+    },
+    {
+      "key": "56ab1",
+      "songName": "Girl i am around you",
+      "hash": "0e5ba8b602a2f1ba4506a4a4361d402605a7f6f1",
+      "levelid": "custom_level_0e5ba8b602a2f1ba4506a4a4361d402605a7f6f1"
+    },
+    {
+      "key": "56aaf",
+      "songName": "ZUTOMAYO - Almost Human (間人間)",
+      "hash": "29b4bcf9c426576d5cfb3a3ff22514d8d90d35dd",
+      "levelid": "custom_level_29b4bcf9c426576d5cfb3a3ff22514d8d90d35dd"
+    },
+    {
+      "key": "56aad",
+      "songName": "Christmas Bomb!! - REDALiCE feat. 鬼人正邪 (CV:小林ゆう)",
+      "hash": "4c0041cfab090cd6e62c0a8b091b9f627177fa11",
+      "levelid": "custom_level_4c0041cfab090cd6e62c0a8b091b9f627177fa11"
+    },
+    {
+      "key": "56aae",
+      "songName": "[V3] Christmas Eve / Sarajevo 12/24 - Trans-Siberian Orchestra",
+      "hash": "26e112ebac9bae911ccdbda764558c9af1940868",
+      "levelid": "custom_level_26e112ebac9bae911ccdbda764558c9af1940868"
+    },
+    {
+      "key": "56aac",
+      "songName": "Jingle Bells (Sneeuw Op Die Sleutel)",
+      "hash": "8699d5c294b856578ec4a36684b1600474e73953",
+      "levelid": "custom_level_8699d5c294b856578ec4a36684b1600474e73953"
+    },
+    {
+      "key": "56aa9",
+      "songName": "Thundergod Software - Kou! & KASOKUKI:Collective",
+      "hash": "e972a1bcf1512fa3dee0075242567fb078864be8",
+      "levelid": "custom_level_e972a1bcf1512fa3dee0075242567fb078864be8"
+    },
+    {
+      "key": "56aa8",
+      "songName": "Seatbelts - Tank!",
+      "hash": "27242152311cc7dd2a922e95e546293fabbaa2c9",
+      "levelid": "custom_level_27242152311cc7dd2a922e95e546293fabbaa2c9"
+    },
+    {
+      "key": "56aa7",
+      "songName": "Haggstrom ",
+      "hash": "ba3902568b6768bf84e37efe53c3c6304fc19684",
+      "levelid": "custom_level_ba3902568b6768bf84e37efe53c3c6304fc19684"
+    },
+    {
+      "key": "56aa3",
+      "songName": "Handle That",
+      "hash": "22211b4a92a54012f018aa5cbf78a1875b18bd21",
+      "levelid": "custom_level_22211b4a92a54012f018aa5cbf78a1875b18bd21"
+    },
+    {
+      "key": "56a9c",
+      "songName": "Exist V4 - Cyberkat S4V",
+      "hash": "13ed897095fc2085264065b403ad7591f355a928",
+      "levelid": "custom_level_13ed897095fc2085264065b403ad7591f355a928"
+    },
+    {
+      "key": "56a98",
       "songName": "Can Can",
-      "hash": "49ab729efb5c075389d6602c4ebde779d80b2e23",
-      "levelid": "custom_level_49ab729efb5c075389d6602c4ebde779d80b2e23"
+      "hash": "6a6c361edde6b17025d36895841d6088df14d229",
+      "levelid": "custom_level_6a6c361edde6b17025d36895841d6088df14d229"
     },
     {
-      "key": "56a67",
-      "songName": "Becky Hill - l0st the pl0t",
-      "hash": "35392910c0fdf81066059aa46a30028e99fba37d",
-      "levelid": "custom_level_35392910c0fdf81066059aa46a30028e99fba37d"
+      "key": "56a94",
+      "songName": "drug store tights",
+      "hash": "af795b465156f68a2b6a1f33a0afc4c8282e72eb",
+      "levelid": "custom_level_af795b465156f68a2b6a1f33a0afc4c8282e72eb"
     },
     {
-      "key": "56a60",
-      "songName": "YOKED - Loose Legs",
-      "hash": "2daea5112ea8e13ac2eac60b6c809ec92e349465",
-      "levelid": "custom_level_2daea5112ea8e13ac2eac60b6c809ec92e349465"
+      "key": "56a93",
+      "songName": "Die Flippers - Lotusblume (1994)  [Noodle]",
+      "hash": "7bb8847f99b221d029f7890a8c303b769c0966e5",
+      "levelid": "custom_level_7bb8847f99b221d029f7890a8c303b769c0966e5"
     },
     {
-      "key": "56a61",
-      "songName": "Olson",
-      "hash": "1e60e436f7e81327eddfb7f66864779478847c3a",
-      "levelid": "custom_level_1e60e436f7e81327eddfb7f66864779478847c3a"
+      "key": "56a13",
+      "songName": "solodotmid - ELF KNIFE",
+      "hash": "4fb66c3970d3b06d006c6fef0e1aa05bad26d924",
+      "levelid": "custom_level_4fb66c3970d3b06d006c6fef0e1aa05bad26d924"
     },
     {
-      "key": "56a18",
-      "songName": "Marasy - SnowMix♪ (feat. 初音ミク)",
-      "hash": "70353f82480fab811e0ff268b0901bc0c711cdd5",
-      "levelid": "custom_level_70353f82480fab811e0ff268b0901bc0c711cdd5"
+      "key": "56a91",
+      "songName": "This music pack might turn me emo.",
+      "hash": "f4738db7bc3af3f4ffbef5aea35d5276556df7f2",
+      "levelid": "custom_level_f4738db7bc3af3f4ffbef5aea35d5276556df7f2"
     },
     {
-      "key": "56a5d",
-      "songName": "Da Tweekaz & The Straikerz - Dancefloor Therapy",
-      "hash": "14c71483c34f1611aeba109918bb7138b8ca0297",
-      "levelid": "custom_level_14c71483c34f1611aeba109918bb7138b8ca0297"
+      "key": "55add",
+      "songName": "[Christhmas Special] Feliz Navidad but with a twist",
+      "hash": "5c1ab2802ae69e70d946878e4c03ae33df7a703a",
+      "levelid": "custom_level_5c1ab2802ae69e70d946878e4c03ae33df7a703a"
     },
     {
-      "key": "56a57",
-      "songName": "we promised",
-      "hash": "60ea661eeed0055a0b6e3a6a0c884ba5b485280a",
-      "levelid": "custom_level_60ea661eeed0055a0b6e3a6a0c884ba5b485280a"
+      "key": "56a8d",
+      "songName": "Rocco - Everybody 9.0 (Ti-Mo Edit)",
+      "hash": "1f8932e0261a7dde7dd26b71c9a1dd3f72f05fdd",
+      "levelid": "custom_level_1f8932e0261a7dde7dd26b71c9a1dd3f72f05fdd"
     },
     {
-      "key": "56a56",
-      "songName": "星間飛行 (マクロスFRONTIER OP2)",
-      "hash": "289febc6164ff2b3aa671b01ad41d9cd8f6dd486",
-      "levelid": "custom_level_289febc6164ff2b3aa671b01ad41d9cd8f6dd486"
+      "key": "56a88",
+      "songName": "RYUWAVE - CURSE OF THE ANCIENT CIVILIZATION",
+      "hash": "ac5ed45baf341257104a39b8bd829bf414af3199",
+      "levelid": "custom_level_ac5ed45baf341257104a39b8bd829bf414af3199"
     },
     {
-      "key": "56a54",
-      "songName": "Sara Bareilles - Love Song",
-      "hash": "7b54cbbc2d7d3340968dde9ae8fd12103751ff7c",
-      "levelid": "custom_level_7b54cbbc2d7d3340968dde9ae8fd12103751ff7c"
+      "key": "56a87",
+      "songName": "toad sings ember from arcaea",
+      "hash": "5d7dd74bfa67c7bef9e4b81cebd5d9965499bb51",
+      "levelid": "custom_level_5d7dd74bfa67c7bef9e4b81cebd5d9965499bb51"
     },
     {
-      "key": "56a51",
-      "songName": "Rihanna - Shut Up and Drive",
-      "hash": "bfe4a0aa24b4ee1c8dff4077bece1771dee20852",
-      "levelid": "custom_level_bfe4a0aa24b4ee1c8dff4077bece1771dee20852"
+      "key": "56a82",
+      "songName": " ePiaeon - Flop Era (feat. Akita Neru)",
+      "hash": "d523c41885df8e285fcac68dda75cd5a31ef9bbd",
+      "levelid": "custom_level_d523c41885df8e285fcac68dda75cd5a31ef9bbd"
     },
     {
-      "key": "56a52",
-      "songName": "Sheryl Crow - Real Gone",
-      "hash": "af1807a134f32a49323549cfe24f6e48e584778e",
-      "levelid": "custom_level_af1807a134f32a49323549cfe24f6e48e584778e"
+      "key": "56a7d",
+      "songName": "Futa (蓋) Vocal.あやぽんず＊ - Shinra-Bansho",
+      "hash": "1f5352370d16f80ddc5735e4dcdbe48a1bdc9f55",
+      "levelid": "custom_level_1f5352370d16f80ddc5735e4dcdbe48a1bdc9f55"
     },
     {
-      "key": "56a53",
-      "songName": "Colbie Caillat - Fallin' For You",
-      "hash": "52229945f8b5b5aebee0ecb634e25bec1e0e2a4c",
-      "levelid": "custom_level_52229945f8b5b5aebee0ecb634e25bec1e0e2a4c"
+      "key": "56a7c",
+      "songName": " [CS New Years 2027 Countdown❄️] Namco Sound Team - Winter Break Classical Medley",
+      "hash": "2131ee0ad6859594407a90e6945b2679d51ca0e9",
+      "levelid": "custom_level_2131ee0ad6859594407a90e6945b2679d51ca0e9"
     },
     {
-      "key": "56a12",
-      "songName": "08-12P我恨明月不照我交响乐版",
-      "hash": "bc61cf68620f26728c9fa50c3bc4cb2ece84c4bf",
-      "levelid": "custom_level_bc61cf68620f26728c9fa50c3bc4cb2ece84c4bf"
+      "key": "56787",
+      "songName": "Space Laces - Keep It Cool",
+      "hash": "6cc259097537365ff30daf03e95982726b8153ce",
+      "levelid": "custom_level_6cc259097537365ff30daf03e95982726b8153ce"
     },
     {
-      "key": "56a4e",
-      "songName": "Don't Speak To Me - Mickey Valen & DEIIN",
-      "hash": "23cc1d8b8358d2ecc6c6e217e6a9bf7237736186",
-      "levelid": "custom_level_23cc1d8b8358d2ecc6c6e217e6a9bf7237736186"
+      "key": "56a78",
+      "songName": "Zephyrianna - Ashes Of ViCTØRY",
+      "hash": "756a3f9d89c0586234e4c1d77ab0a3ae9e7b7f29",
+      "levelid": "custom_level_756a3f9d89c0586234e4c1d77ab0a3ae9e7b7f29"
     },
     {
-      "key": "56a4b",
-      "songName": "K-N-P (けーえぬP) - Snowy Swingy (feat. Hatsune Miku)",
-      "hash": "3e6dcdff3d18ede8c87dd5069727d016784dbe98",
-      "levelid": "custom_level_3e6dcdff3d18ede8c87dd5069727d016784dbe98"
+      "key": "56a4d",
+      "songName": "Joyful - randy dance (joyful remix)",
+      "hash": "7fcaebfe00ee12bb7d6fe6f0e78a24131e08daee",
+      "levelid": "custom_level_7fcaebfe00ee12bb7d6fe6f0e78a24131e08daee"
     },
     {
-      "key": "56a15",
-      "songName": "[平安夜特辑]takehirotei-SEISHUN://NO_HACKING(Cut ver.)",
-      "hash": "b896d4320d1b913c159e9cf0818c80e9c25e85e0",
-      "levelid": "custom_level_b896d4320d1b913c159e9cf0818c80e9c25e85e0"
+      "key": "56a72",
+      "songName": " SeanVr1981  Santa sees you when you're sleeping and knows when you're awake ",
+      "hash": "d9ef321a6898eb10d6588a13afd20797ba4e24d1",
+      "levelid": "custom_level_d9ef321a6898eb10d6588a13afd20797ba4e24d1"
     },
     {
-      "key": "56a44",
-      "songName": "[VNJS] ZERA - BlackY, Yooh",
-      "hash": "10280a2e146bea46b178e3d2ec9fec68558fa373",
-      "levelid": "custom_level_10280a2e146bea46b178e3d2ec9fec68558fa373"
+      "key": "56963",
+      "songName": "[2026 Christmas & Winter] Aut0 & ADA & celtix - -☆Monolith☆-",
+      "hash": "523a33f25914ca8499a09f5a1e6d1dd8f71d21bc",
+      "levelid": "custom_level_523a33f25914ca8499a09f5a1e6d1dd8f71d21bc"
     },
     {
-      "key": "56a42",
-      "songName": "Idina Menzel, Disney - Let It Go [Chroma + Noodle]",
-      "hash": "38835b3259e9c34492bb5e5e025efb90e2ae04ca",
-      "levelid": "custom_level_38835b3259e9c34492bb5e5e025efb90e2ae04ca"
+      "key": "56a71",
+      "songName": "Wayawayawaaa!",
+      "hash": "12e5387b4341bf1406a48a2b49bef1562f8d9f16",
+      "levelid": "custom_level_12e5387b4341bf1406a48a2b49bef1562f8d9f16"
     },
     {
-      "key": "56a40",
-      "songName": "Muhahaha (Loose Legs edition)",
-      "hash": "dc57342611e95eb418d45449832a5d2d1708be18",
-      "levelid": "custom_level_dc57342611e95eb418d45449832a5d2d1708be18"
-    },
-    {
-      "key": "56a3b",
-      "songName": "2008",
-      "hash": "c20280718f161b5839c273f61c926be325ff4802",
-      "levelid": "custom_level_c20280718f161b5839c273f61c926be325ff4802"
-    },
-    {
-      "key": "569e6",
-      "songName": "Pat & Sean - The Distance (Cake) + 'Twas the Night Before Christmas",
-      "hash": "59d1682ee4f642abcd280b0cfb8dfc093180012a",
-      "levelid": "custom_level_59d1682ee4f642abcd280b0cfb8dfc093180012a"
-    },
-    {
-      "key": "56a3a",
-      "songName": "[CS New Years 2027 Countdown ❄️]  Zoidy_ - Christmas Eve",
-      "hash": "70d2ddad6cba0980cea6f0570aa62cb06ca62e31",
-      "levelid": "custom_level_70d2ddad6cba0980cea6f0570aa62cb06ca62e31"
-    },
-    {
-      "key": "56a38",
-      "songName": "i think i'm addicted - oskar med k",
-      "hash": "8e849d4e97d4bf1a8afc5bbb8c839bbf77328b1f",
-      "levelid": "custom_level_8e849d4e97d4bf1a8afc5bbb8c839bbf77328b1f"
-    },
-    {
-      "key": "56a36",
-      "songName": " Treb - D!E",
-      "hash": "7952d7a398a75a4d7d1284d69b7509565715d8d2",
-      "levelid": "custom_level_7952d7a398a75a4d7d1284d69b7509565715d8d2"
-    },
-    {
-      "key": "56a34",
-      "songName": "[VNJS] Imperial Circus Dead Decadence - Yuuaku no Inori - Anima immortalis est",
-      "hash": "a701a0bb2bcdd9bef64e601bd0df3ed589bfd259",
-      "levelid": "custom_level_a701a0bb2bcdd9bef64e601bd0df3ed589bfd259"
-    },
-    {
-      "key": "56a32",
-      "songName": "Stolen From Each Other",
-      "hash": "a98560e8dd48476a94638c64046088b33e5f997b",
-      "levelid": "custom_level_a98560e8dd48476a94638c64046088b33e5f997b"
-    },
-    {
-      "key": "56a30",
-      "songName": "Digital Black",
-      "hash": "ce2a9b10d247c3687c8f4c7278112feb2e7b5d61",
-      "levelid": "custom_level_ce2a9b10d247c3687c8f4c7278112feb2e7b5d61"
-    },
-    {
-      "key": "56a2f",
-      "songName": "Tiny Island",
-      "hash": "8a79eb24d924f29077fc61c6b9c8e829bcd508ff",
-      "levelid": "custom_level_8a79eb24d924f29077fc61c6b9c8e829bcd508ff"
-    },
-    {
-      "key": "56a2e",
-      "songName": "envy (slowed)",
-      "hash": "62991ceb0b80965ffdf14ac2c4caabfe8094ec71",
-      "levelid": "custom_level_62991ceb0b80965ffdf14ac2c4caabfe8094ec71"
-    },
-    {
-      "key": "56a2c",
-      "songName": "AI♡SCREAM! - AiScReam",
-      "hash": "a8ba49235f8a54e41201f12fd1cc772729242c52",
-      "levelid": "custom_level_a8ba49235f8a54e41201f12fd1cc772729242c52"
-    },
-    {
-      "key": "56a2b",
-      "songName": "fripSide - a little christmas time",
-      "hash": "83843306d3b97421b1ca2230d209433f7da0a635",
-      "levelid": "custom_level_83843306d3b97421b1ca2230d209433f7da0a635"
-    },
-    {
-      "key": "56a2a",
-      "songName": "NINAO",
-      "hash": "5d3185cdee2073cc62bdb7e881168bc752fc628c",
-      "levelid": "custom_level_5d3185cdee2073cc62bdb7e881168bc752fc628c"
-    },
-    {
-      "key": "56a29",
-      "songName": "One Million Beers Please",
-      "hash": "646b0bba7a68dd5e76d77455c8be176631c3caa3",
-      "levelid": "custom_level_646b0bba7a68dd5e76d77455c8be176631c3caa3"
-    },
-    {
-      "key": "56a27",
-      "songName": "Dragula",
-      "hash": "e0c65d6c621d72bb23cadf8ad3c71a720b202f0f",
-      "levelid": "custom_level_e0c65d6c621d72bb23cadf8ad3c71a720b202f0f"
-    },
-    {
-      "key": "56a26",
-      "songName": "mentale crisis (time to rock)",
-      "hash": "ffc521acedbb22db7aa451d1e1615bbc19112c75",
-      "levelid": "custom_level_ffc521acedbb22db7aa451d1e1615bbc19112c75"
-    },
-    {
-      "key": "56a25",
-      "songName": "try this sound",
-      "hash": "30d1e1126ec8f1bef579ba7936a4dbe4363dc8eb",
-      "levelid": "custom_level_30d1e1126ec8f1bef579ba7936a4dbe4363dc8eb"
-    },
-    {
-      "key": "56a24",
-      "songName": "Did bro made the comeback?",
-      "hash": "fddd6dd4310a9899a5597737a79c783584e7d09b",
-      "levelid": "custom_level_fddd6dd4310a9899a5597737a79c783584e7d09b"
-    },
-    {
-      "key": "56a1f",
-      "songName": "EXACTLY WHAT YOU RUN FROM YOU END UP CHASING (idk jump test ig)",
-      "hash": "b2f1cdd7f7bb11501f9c577c642db78c3a915690",
-      "levelid": "custom_level_b2f1cdd7f7bb11501f9c577c642db78c3a915690"
-    },
-    {
-      "key": "56a17",
-      "songName": "SIREN-PARTY",
-      "hash": "380be918d413d175b5be4888be09bc02d09c7c13",
-      "levelid": "custom_level_380be918d413d175b5be4888be09bc02d09c7c13"
-    },
-    {
-      "key": "56a11",
-      "songName": "08-09暮色回响-兰音Reine",
-      "hash": "a9e5b94b7a62b0b9f18e2477fbc8a112fe89842a",
-      "levelid": "custom_level_a9e5b94b7a62b0b9f18e2477fbc8a112fe89842a"
+      "key": "56a70",
+      "songName": "ChainsFR - Como Se Dice",
+      "hash": "30df218d9fd1b97299c28e83003ef39c34888d81",
+      "levelid": "custom_level_30df218d9fd1b97299c28e83003ef39c34888d81"
     }
   ],
   "image": ""
